@@ -1,0 +1,8 @@
+(version 1)
+# Sequoia rev-A custom design rules: 2.0 mm isolation barriers for CAN and DI
+(rule "barrier_iso_can"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'ISO_CAN' && B.NetClass != 'ISO_CAN' && B.NetName != 'unconnected-*'"))
+(rule "barrier_iso_di"
+  (constraint clearance (min 2.0mm))
+  (condition "A.NetClass == 'ISO_DI' && B.NetClass != 'ISO_DI' && B.NetName != 'unconnected-*'"))

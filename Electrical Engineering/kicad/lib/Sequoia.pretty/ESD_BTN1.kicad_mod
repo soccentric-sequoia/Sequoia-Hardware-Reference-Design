@@ -1,0 +1,109 @@
+(footprint "ESD_BTN1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "0ac1b508-c7f1-4e6f-8ffa-0b79b5a3406c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "ESD_BTN1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "06f33650-c5e6-4230-9573-1c7a89e4a12f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f58f6dca-cc72-4bd5-bf33-ce9d76e96f1a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7a488d5b-84c7-4f43-99ee-c34e0c8ea8b0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2 -2.25)
+		(end 2 2.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f27a4126-fdfc-40c6-a957-f55bd376c3ee")
+	)
+	(fp_rect
+		(start -2.25 -2.5)
+		(end 2.25 2.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "03d347c4-0ddc-46a1-a024-4ffae96916ac")
+	)
+	(fp_rect
+		(start -2 -2.25)
+		(end 2 2.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2bdcb15e-058e-44fd-aa17-e2c11a941158")
+	)
+	(pad "1" smd rect
+		(at -0.8 0)
+		(size 0.56 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "1e60d59e-0b88-41a9-b2fd-c51486c429ee")
+	)
+	(pad "2" smd rect
+		(at 0.8 0)
+		(size 0.56 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3105617b-e723-459b-a517-766b3a1dbd03")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Sequoia.3dshapes/ESD_BTN1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

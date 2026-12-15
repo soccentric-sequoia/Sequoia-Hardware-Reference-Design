@@ -1,0 +1,100 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-15T01:58:10",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001",
+            "violations": []
+        },
+        {
+            "path": "/8.1  Power_In/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/e65cf77d-89c2-580e-be57-b7557219b6a6",
+            "violations": []
+        },
+        {
+            "path": "/8.2  Power_Rails/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/431e35bc-6d47-5c86-9e09-9ec79bc8832b",
+            "violations": []
+        },
+        {
+            "path": "/8.3  Sequencing/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/db286eae-a9ab-5951-b48d-618daa8a6a46",
+            "violations": []
+        },
+        {
+            "path": "/8.4  Module/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/efac44f0-1241-5cd8-9a79-42c6d0370b18",
+            "violations": []
+        },
+        {
+            "path": "/8.5  Storage_M2/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/1cabcde6-6417-5b96-9c53-b874247d4865",
+            "violations": []
+        },
+        {
+            "path": "/8.6  Ethernet/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/501abec8-68b6-5f08-9902-aa5b34f89c3a",
+            "violations": []
+        },
+        {
+            "path": "/8.7  USB/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/47e9b8c4-0aca-5c0e-ba8e-252c6908edea",
+            "violations": []
+        },
+        {
+            "path": "/8.8  Display/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/24be7210-df1e-5ae5-88e8-f6b1f53157b9",
+            "violations": []
+        },
+        {
+            "path": "/8.9  Audio/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/53b71d4e-def0-5e30-b79f-0ccc36430078",
+            "violations": []
+        },
+        {
+            "path": "/8.10  Serial_POS/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/06fc8e3b-29ee-51b4-bd48-82949b733dd9",
+            "violations": []
+        },
+        {
+            "path": "/8.11  BMC_CAN_GPIO/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/4af5be00-7029-5836-8619-09cd457fb8c2",
+            "violations": []
+        },
+        {
+            "path": "/8.12  Service/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/9cc52747-9821-5795-a564-50bbcec476fc",
+            "violations": []
+        },
+        {
+            "path": "/8.13  Front_Panel/",
+            "uuid_path": "/3f5b6a3b-6f6e-4d8a-9b1c-acad1a000001/c78882af-0b16-5ec7-b51b-a7c677be5cab",
+            "violations": []
+        }
+    ],
+    "source": "Sequoia.kicad_sch"
+}

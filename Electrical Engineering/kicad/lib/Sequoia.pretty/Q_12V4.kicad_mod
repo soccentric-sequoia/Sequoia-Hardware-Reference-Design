@@ -1,0 +1,116 @@
+(footprint "Q_12V4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "027b7383-9f34-4151-9e15-17ee787fd7e3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Q_12V4"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "701fa785-6008-4daa-8983-44fe004f6d98")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "223b9e38-e7a4-4f32-b9e8-895fbd4ff65a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a5272a44-3b12-4491-a4d0-375dae449987")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2.5 -3)
+		(end 2.5 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e9ee834d-129d-413b-ab15-8705e2a733a6")
+	)
+	(fp_rect
+		(start -2.75 -3.25)
+		(end 2.75 3.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b302586c-d09a-434d-8b96-0eef0ce69b02")
+	)
+	(fp_rect
+		(start -2.5 -3)
+		(end 2.5 3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "dbf17760-c80a-4faf-8c74-90fda350900b")
+	)
+	(pad "1" smd rect
+		(at -1 -0.8)
+		(size 0.7 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "678d7516-f5a4-411f-b74b-1b00d9750d7f")
+	)
+	(pad "2" smd rect
+		(at -1 0.8)
+		(size 0.7 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d7c1ed78-18dc-4d49-96a8-6246e57942ea")
+	)
+	(pad "3" smd rect
+		(at 1 -0.8)
+		(size 0.7 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "4642c47d-c29c-41e3-af32-e55eaf978b08")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Sequoia.3dshapes/Q_12V4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

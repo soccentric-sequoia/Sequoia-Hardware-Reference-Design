@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="64mm" viewBox="0 0 120 64">
+<rect width="120" height="64" fill="white" stroke="black" stroke-width="0.2"/>
+<text x="3" y="5" font-family="sans-serif" font-size="2.2" font-weight="bold">Sequoia rev-A rear I/O legend</text>
+<text x="3" y="10.0" font-family="sans-serif" font-size="1.6">12-24V DC</text>
+<text x="3" y="14.5" font-family="sans-serif" font-size="1.6">LAN1 LAN2</text>
+<text x="3" y="19.0" font-family="sans-serif" font-size="1.6">LAN3 LAN4</text>
+<text x="3" y="23.5" font-family="sans-serif" font-size="1.6">USB 10G</text>
+<text x="3" y="28.0" font-family="sans-serif" font-size="1.6">USB-C</text>
+<text x="3" y="32.5" font-family="sans-serif" font-size="1.6">DP / HDMI</text>
+<text x="3" y="37.0" font-family="sans-serif" font-size="1.6">COM1 / COM2</text>
+<text x="3" y="41.5" font-family="sans-serif" font-size="1.6">DRAWER</text>
+<text x="3" y="46.0" font-family="sans-serif" font-size="1.6">DC ONLY - NO 24V AC</text>
+</svg>

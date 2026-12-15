@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="52mm" viewBox="0 0 120 52">
+<rect width="120" height="52" fill="white" stroke="black" stroke-width="0.2"/>
+<text x="3" y="5" font-family="sans-serif" font-size="2.2" font-weight="bold">Sequoia rev-A rating label</text>
+<text x="3" y="10.0" font-family="sans-serif" font-size="1.6">Sequoia rev-A</text>
+<text x="3" y="14.5" font-family="sans-serif" font-size="1.6">12-24 V DC, 100 W max (8.3 A at 12 V, 4.2 A at 24 V)</text>
+<text x="3" y="19.0" font-family="sans-serif" font-size="1.6">DC only, 24 V AC not supported</text>
+<text x="3" y="23.5" font-family="sans-serif" font-size="1.6">0..+40 C (N100) / 0..+35 C (N305)</text>
+<text x="3" y="28.0" font-family="sans-serif" font-size="1.6">Module 0-60 C (DFRobot)</text>
+<text x="3" y="32.5" font-family="sans-serif" font-size="1.6">Serial / MAC QR</text>
+<text x="3" y="37.0" font-family="sans-serif" font-size="1.6">IEC 60417-5041 hot surface</text>
+</svg>

@@ -1,0 +1,130 @@
+(footprint "U_PERST1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "72e9249a-f781-4d51-8845-18ef54c43c45")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "U_PERST1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4e79b762-bf70-4d2b-b91e-253da68044d7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "64ec2400-519e-495d-91d0-b0026d97defd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef177b83-6158-4a8f-a881-7d54fa29799b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.45 -0.8)
+		(end 1.45 0.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e3f7f827-9416-4aa7-81dd-513c409dbc87")
+	)
+	(fp_rect
+		(start -1.7 -1.05)
+		(end 1.7 1.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7d3c11d4-7696-4058-b699-02b1fb674a87")
+	)
+	(fp_rect
+		(start -1.45 -0.8)
+		(end 1.45 0.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "308a6a18-347b-45e2-b0a3-956106175072")
+	)
+	(pad "1" smd rect
+		(at -0.566666 -0.32)
+		(size 0.283333 0.224)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "7fb93f45-83e5-4fbc-9de1-827da7ec8352")
+	)
+	(pad "2" smd rect
+		(at 0 -0.32)
+		(size 0.283333 0.224)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c3d99eb1-10e2-4c70-b257-56fc105622bc")
+	)
+	(pad "3" smd rect
+		(at 0.566666 -0.32)
+		(size 0.283333 0.224)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "c56055f6-f37c-45ec-86c5-24db994d2e59")
+	)
+	(pad "4" smd rect
+		(at -0.566666 0.32)
+		(size 0.283333 0.224)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "904a4e60-13c0-457a-b924-648ee40a9231")
+	)
+	(pad "5" smd rect
+		(at 0 0.32)
+		(size 0.283333 0.224)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b5af52ef-2610-49bb-a973-64c9be05c2d1")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Sequoia.3dshapes/U_PERST1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

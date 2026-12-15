@@ -1,0 +1,116 @@
+(footprint "Q_IDEAL"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "181d649a-528b-4d8f-ba0b-469b1c7c3931")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Q_IDEAL"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5fa69a06-350a-403b-8cdf-9544eee5abce")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8861d120-8fae-48cc-b43b-591b8c3ed944")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9c57d35-edb7-40f0-a98e-9dba31be2ddf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -2 -2.25)
+		(end 2 2.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2f78a7f1-5d8d-4180-b26a-28f1700557ae")
+	)
+	(fp_rect
+		(start -2.25 -2.5)
+		(end 2.25 2.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9501afdb-b76e-4bd0-97b8-47dbfe6dffe7")
+	)
+	(fp_rect
+		(start -2 -2.25)
+		(end 2 2.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f2cfce47-85bd-49f4-8b0f-24062057368a")
+	)
+	(pad "1" smd rect
+		(at -0.8 -0.8)
+		(size 0.56 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "189b4195-95fe-4234-9ee0-7a783e13ee74")
+	)
+	(pad "2" smd rect
+		(at -0.8 0.8)
+		(size 0.56 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "76a97fd9-4ad6-4bcc-8ccd-8e849b983e33")
+	)
+	(pad "3" smd rect
+		(at 0.8 -0.8)
+		(size 0.56 0.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b869d0fe-f767-4b08-9833-cb0cba87ff3b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/Sequoia.3dshapes/Q_IDEAL.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

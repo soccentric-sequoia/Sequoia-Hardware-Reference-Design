@@ -1,0 +1,16 @@
+part,qty,material_or_mpn,finish,model_label
+top-heatsink,1,6063-T5 extrusion + CNC,Black anodise,TopHeatsink
+base-tray,1,SECC 1.2 mm,Black powder coat,BaseTray
+rear-panel,1,5052-H32 1.5 mm,Black powder coat,RearPanel
+io-shield,1,Stainless 1.4301 0.5 mm,Passivated,IOShield
+front-panel,1,5052-H32 1.5 mm,Black powder coat,FrontPanel
+cable-exit-plate,1,5052-H32 1.5 mm,Black powder coat,CableExitPlate
+button-cap,1,PC,Black,ButtonCap
+light-pipe,3,PC optical,Clear,LightPipes
+antenna-plug,6,ABS,Black (STD blanking),AntennaPlugs
+gap-pad,4,Soft thermal pad 1.5 mm >=3 W/mK,—,Purchased
+screw-M3x6,22,Stainless A2,—,Purchased
+screw-6-32x50,4,Stainless A2,—,Purchased
+feet-rubber,4,3M SJ5302,—,Purchased
+emi-gasket,1 set,Fabric-over-foam 5x3 mm,—,Purchased
+grommet-16mm,3,Split rubber grommet,—,Purchased

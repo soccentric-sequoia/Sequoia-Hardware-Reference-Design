@@ -1,0 +1,47 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 362 >>
+stream
+BT /F1 10 Tf 40 780 Td
+(Sequoia rev-A rating label) Tj
+0 -14 Td
+(Sequoia rev-A) Tj
+0 -14 Td
+(12-24 V DC, 100 W max \(8.3 A at 12 V, 4.2 A at 24 V\)) Tj
+0 -14 Td
+(DC only, 24 V AC not supported) Tj
+0 -14 Td
+(0..+40 C \(N100\) / 0..+35 C \(N305\)) Tj
+0 -14 Td
+(Module 0-60 C \(DFRobot\)) Tj
+0 -14 Td
+(Serial / MAC QR) Tj
+0 -14 Td
+(IEC 60417-5041 hot surface) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000654 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+724
+%%EOF

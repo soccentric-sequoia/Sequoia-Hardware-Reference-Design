@@ -1,0 +1,2380 @@
+product: Sequoia
+revision: rev-A
+generated: '2026-12-08'
+connectors:
+  J_DCIN:
+    ref: J1
+    description: 12-24 V DC locking 5.5/2.5 mm barrel jack, >= 10 A
+    mpn: PJ-063BH
+    footprint: Sequoia:J_DCIN
+    pins:
+    - pin: '1'
+      net: VIN_RAW
+      mpn: PJ-063BH
+      footprint: Sequoia:J_DCIN
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: PJ-063BH
+      footprint: Sequoia:J_DCIN
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: PJ-063BH
+      footprint: Sequoia:J_DCIN
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND_CHASSIS
+      mpn: PJ-063BH
+      footprint: Sequoia:J_DCIN
+      variant: ALL
+      dnp: false
+  J_ETH12:
+    ref: J8
+    description: 2x1 stacked 2.5G RJ45 magjack with LEDs
+    mpn: '7498211122'
+    footprint: Sequoia:J_ETH12
+    pins:
+    - pin: '2'
+      net: MDI1_0_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: MDI1_1_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: MDI1_1_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: MDI1_2_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: MDI1_2_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: MDI1_3_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: MDI1_3_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: MDI2_0_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: MDI2_0_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: MDI2_1_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: MDI2_2_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: MDI2_2_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: MDI2_3_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: +3V3_LAN
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: +3V3_LAN
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: GND_CHASSIS
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: GND
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH12
+      variant: ALL
+      dnp: false
+  J_ETH34:
+    ref: J9
+    description: 2x1 stacked 2.5G RJ45 magjack with LEDs
+    mpn: '7498211122'
+    footprint: Sequoia:J_ETH34
+    pins:
+    - pin: '3'
+      net: MDI3_1_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: MDI3_1_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: MDI3_2_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: MDI3_2_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: MDI3_3_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: MDI4_0_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: MDI4_0_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: MDI4_1_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: MDI4_2_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: MDI4_2_N
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: MDI4_3_P
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: +3V3_LAN
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: +3V3_LAN
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: GND_CHASSIS
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: GND
+      mpn: '7498211122'
+      footprint: Sequoia:J_ETH34
+      variant: ALL
+      dnp: false
+  J_USB3A:
+    ref: J10
+    description: 2x stacked USB-A 3.2 Gen2 receptacle
+    mpn: '692122030100'
+    footprint: Sequoia:J_USB3A
+    pins:
+    - pin: '2'
+      net: USB2_P1_DM
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: USB2_P1_DP
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: USB3_RX_P_C
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: USB3_TX_P_C
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: GND_CHASSIS
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: USB2_P2_DM
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: USB2_P2_DP
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: USB3_P2_TX_N_C
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: USB3_P2_TX_P_C
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: GND
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: GND_CHASSIS
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: GND_CHASSIS
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: '692122030100'
+      footprint: Sequoia:J_USB3A
+      variant: ALL
+      dnp: false
+  J_USBC:
+    ref: J11
+    description: 'USB-C receptacle: USB 2.0 + 5 V/3 A source'
+    mpn: USB4105-GF-A
+    footprint: Sequoia:J_USBC
+    pins:
+    - pin: '2'
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Sequoia:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: USBC_CC2
+      mpn: USB4105-GF-A
+      footprint: Sequoia:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: USB2_P6_DP
+      mpn: USB4105-GF-A
+      footprint: Sequoia:J_USBC
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: USB2_P6_DM
+      mpn: USB4105-GF-A
+      footprint: Sequoia:J_USBC
+      variant: ALL
+      dnp: false
+  J_DPHDMI:
+    ref: J15
+    description: Stacked DP 1.4 over HDMI 2.0 combo receptacle
+    mpn: DPHDMI-ITX-1
+    footprint: Sequoia:J_DPHDMI
+    pins:
+    - pin: '4'
+      net: HDMI_D1_N
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: HDMI_D2_P
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: HDMI_D2_N
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: HDMI_CLK_P
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: HDMI_CLK_N
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: HDMI_SDA
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: HDMI_SCL
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: HDMI_CEC
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: HDMI_HPD
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: HDMI_SDA
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: HDMI_SCL
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: HDMI_CEC
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: HDMI_HPD
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: HDMI_5V
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: DP_LANE0_N
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: DP_LANE1_P
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: DP_LANE2_P
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '23'
+      net: DP_LANE2_N
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: DP_LANE3_P
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '25'
+      net: DP_LANE3_N
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: DP_AUX_P
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '27'
+      net: DP_AUX_N
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+    - pin: '28'
+      net: GND
+      mpn: DPHDMI-ITX-1
+      footprint: Sequoia:J_DPHDMI
+      variant: ALL
+      dnp: false
+  J_COM:
+    ref: J21
+    description: Stacked dual DE-9 male COM1 (lower) / COM2 (upper)
+    mpn: 189-009-613R571
+    footprint: Sequoia:J_COM
+    pins:
+    - pin: '1'
+      net: COM1_DCD
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: COM1_RX
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: COM1_TX
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: COM1_DTR
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: COM1_DSR
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: COM1_RTS
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: COM1_CTS
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: COM1_P9
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: COM2_RX
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: COM2_TX
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: COM2_DSR
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: COM2_RTS
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: COM2_CTS
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: COM2_P9
+      mpn: 189-009-613R571
+      footprint: Sequoia:J_COM
+      variant: ALL
+      dnp: false
+  J_CD:
+    ref: J26
+    description: Cash drawer RJ12 6P6C shielded
+    mpn: RJHSE-5381-06
+    footprint: Sequoia:J_CD
+    pins:
+    - pin: '1'
+      net: GND_CHASSIS
+      mpn: RJHSE-5381-06
+      footprint: Sequoia:J_CD
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: DRAWER_SOL1
+      mpn: RJHSE-5381-06
+      footprint: Sequoia:J_CD
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: DRAWER_SENSE
+      mpn: RJHSE-5381-06
+      footprint: Sequoia:J_CD
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: +24V_DRW
+      mpn: RJHSE-5381-06
+      footprint: Sequoia:J_CD
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: DRAWER_SOL2
+      mpn: RJHSE-5381-06
+      footprint: Sequoia:J_CD
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: RJHSE-5381-06
+      footprint: Sequoia:J_CD
+      variant: ALL
+      dnp: false
+  J_SVC:
+    ref: J32
+    description: Service USB-C UFP receptacle
+    mpn: USB4105-GF-A
+    footprint: Sequoia:J_SVC
+    pins:
+    - pin: '1'
+      net: SVC_VBUS
+      mpn: USB4105-GF-A
+      footprint: Sequoia:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: USB4105-GF-A
+      footprint: Sequoia:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SVC_CC1
+      mpn: USB4105-GF-A
+      footprint: Sequoia:J_SVC
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SVC_CC2
+      mpn: USB4105-GF-A
+      footprint: Sequoia:J_SVC
+      variant: ALL
+      dnp: false
+  J_LOUT:
+    ref: J17
+    description: 3.5 mm line-out jack on front edge
+    mpn: SJ-3523-SMT
+    footprint: Sequoia:J_LOUT
+    pins:
+    - pin: '1'
+      net: CODEC_LOUT
+      mpn: SJ-3523-SMT
+      footprint: Sequoia:J_LOUT
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CODEC_ROUT
+      mpn: SJ-3523-SMT
+      footprint: Sequoia:J_LOUT
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: AGND
+      mpn: SJ-3523-SMT
+      footprint: Sequoia:J_LOUT
+      variant: ALL
+      dnp: false
+  J_MIC:
+    ref: J18
+    description: 3.5 mm mic-in jack on front edge
+    mpn: SJ-3523-SMT
+    footprint: Sequoia:J_MIC
+    pins:
+    - pin: '1'
+      net: CODEC_MIC1
+      mpn: SJ-3523-SMT
+      footprint: Sequoia:J_MIC
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CODEC_MIC2
+      mpn: SJ-3523-SMT
+      footprint: Sequoia:J_MIC
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: AGND
+      mpn: SJ-3523-SMT
+      footprint: Sequoia:J_MIC
+      variant: ALL
+      dnp: false
+  J_DIO:
+    ref: J29
+    description: 10-pos pluggable field terminal (DI1-4, DO1-4)
+    mpn: MC 1,5/10-G-3,5
+    footprint: Sequoia:J_DIO
+    pins:
+    - pin: '1'
+      net: DI1_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: DI2_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: DI3_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: DI4_IN
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: DI_COM
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: DO1_OUT
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: DO2_OUT
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: DO3_OUT
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: DO4_OUT
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: DO_GND
+      mpn: MC 1,5/10-G-3,5
+      footprint: Sequoia:J_DIO
+      variant: ALL
+      dnp: false
+  J_CAN:
+    ref: J28
+    description: Isolated CAN-FD 1x4 header
+    mpn: TSW-104-07-G-S
+    footprint: Sequoia:J_CAN
+    pins:
+    - pin: '3'
+      net: GND_ISO_CAN
+      mpn: TSW-104-07-G-S
+      footprint: Sequoia:J_CAN
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND_CHASSIS
+      mpn: TSW-104-07-G-S
+      footprint: Sequoia:J_CAN
+      variant: ALL
+      dnp: false
+  J_COM3:
+    ref: J22
+    description: COM3 2x5 IDC header
+    mpn: TSW-105-07-G-D
+    footprint: Sequoia:J_COM3
+    pins:
+    - pin: '1'
+      net: COM3_RX_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: COM3_RX_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: COM3_TX_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: COM3_TX_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: COM3_RX_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: COM3_TX_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: COM3_RX_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: COM3_TX_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM3
+      variant: ALL
+      dnp: false
+  J_COM4:
+    ref: J23
+    description: COM4 2x5 IDC header
+    mpn: TSW-105-07-G-D
+    footprint: Sequoia:J_COM4
+    pins:
+    - pin: '1'
+      net: COM4_RX_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: COM4_RX_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: COM4_TX_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: COM4_TX_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: COM4_RX_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: COM4_TX_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: COM4_RX_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: COM4_TX_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: GND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_COM4
+      variant: ALL
+      dnp: false
+  J_TOUCH:
+    ref: J13
+    description: Touch panel USB header 1x5
+    mpn: B5B-XH-A
+    footprint: Sequoia:J_TOUCH
+    pins:
+    - pin: '1'
+      net: VBUS_TOUCH
+      mpn: B5B-XH-A
+      footprint: Sequoia:J_TOUCH
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: HUB_D3_N
+      mpn: B5B-XH-A
+      footprint: Sequoia:J_TOUCH
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: B5B-XH-A
+      footprint: Sequoia:J_TOUCH
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: B5B-XH-A
+      footprint: Sequoia:J_TOUCH
+      variant: ALL
+      dnp: false
+  J_EDP:
+    ref: J16
+    description: eDP 1.4 40-pin kiosk panel connector
+    mpn: 20455-040E-12
+    footprint: Sequoia:J_EDP
+    pins:
+    - pin: '1'
+      net: EDP_LANE0_P
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: EDP_LANE0_N
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: EDP_LANE1_P
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: EDP_LANE1_N
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: EDP_LANE2_P
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: EDP_LANE2_N
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: EDP_LANE3_P
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: EDP_LANE3_N
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: EDP_CLK_P
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: EDP_CLK_N
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: EDP_LANE0_P
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: EDP_LANE0_N
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: EDP_AUX_P
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: EDP_AUX_N
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: EDP_HPD
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: BACKLIGHT_12V
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: FAN_PWM
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: PANEL_VDD
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: +3V3
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: GND
+      mpn: 20455-040E-12
+      footprint: Sequoia:J_EDP
+      variant: ALL
+      dnp: false
+  J_FP:
+    ref: J30
+    description: Intel front-panel header 2x5
+    mpn: TSW-105-07-G-D
+    footprint: Sequoia:J_FP
+    pins:
+    - pin: '1'
+      net: FP_HDD_LED_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_FP
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: FP_PWR_LED_P
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_FP
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: FP_HDD_LED_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_FP
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: FP_PWR_LED_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_FP
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_FP
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: FP_PWR_BTN_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_FP
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_FP
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: FP_RESET_N
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_FP
+      variant: ALL
+      dnp: false
+  J_USB2F:
+    ref: J12
+    description: Intel USB 2.0 front header 2x5
+    mpn: TSW-105-07-G-D
+    footprint: Sequoia:J_USB2F
+    pins:
+    - pin: '4'
+      net: GND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_USB2F
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_USB2F
+      variant: ALL
+      dnp: false
+  J_AUDF:
+    ref: J19
+    description: Intel HD Audio front header 2x5
+    mpn: TSW-105-07-G-D
+    footprint: Sequoia:J_AUDF
+    pins:
+    - pin: '1'
+      net: CODEC_LOUT
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_AUDF
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: CODEC_ROUT
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_AUDF
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: AGND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_AUDF
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: CODEC_LIN
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_AUDF
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: CODEC_RIN
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_AUDF
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: CODEC_MIC1
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_AUDF
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: AUDF_PRESENCE
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_AUDF
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: AGND
+      mpn: TSW-105-07-G-D
+      footprint: Sequoia:J_AUDF
+      variant: ALL
+      dnp: false
+  J_SPK:
+    ref: J20
+    description: Speaker header 1x4
+    mpn: B4B-XH-A
+    footprint: Sequoia:J_SPK
+    pins:
+    - pin: '1'
+      net: SPK_L+
+      mpn: B4B-XH-A
+      footprint: Sequoia:J_SPK
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: SPK_L-
+      mpn: B4B-XH-A
+      footprint: Sequoia:J_SPK
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: SPK_R+
+      mpn: B4B-XH-A
+      footprint: Sequoia:J_SPK
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: SPK_R-
+      mpn: B4B-XH-A
+      footprint: Sequoia:J_SPK
+      variant: ALL
+      dnp: false
+  J_PUSB:
+    ref: J14
+    description: Powered-USB internal 2x4 header (USB2 + 12 V + 5 V)
+    mpn: TSW-104-07-G-D
+    footprint: Sequoia:J_PUSB
+    pins:
+    - pin: '4'
+      net: GND
+      mpn: TSW-104-07-G-D
+      footprint: Sequoia:J_PUSB
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PUSB_12V
+      mpn: TSW-104-07-G-D
+      footprint: Sequoia:J_PUSB
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: GND
+      mpn: TSW-104-07-G-D
+      footprint: Sequoia:J_PUSB
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: GND
+      mpn: TSW-104-07-G-D
+      footprint: Sequoia:J_PUSB
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: GND
+      mpn: TSW-104-07-G-D
+      footprint: Sequoia:J_PUSB
+      variant: ALL
+      dnp: false
+  J_FAN:
+    ref: J31
+    description: 4-pin PWM fan header (DNP in Sequoia case)
+    mpn: 22-23-2041
+    footprint: Sequoia:J_FAN
+    pins:
+    - pin: '1'
+      net: GND
+      mpn: 22-23-2041
+      footprint: Sequoia:J_FAN
+      variant: DNP
+      dnp: false
+    - pin: '2'
+      net: +12V
+      mpn: 22-23-2041
+      footprint: Sequoia:J_FAN
+      variant: DNP
+      dnp: false
+    - pin: '3'
+      net: FAN_TACH
+      mpn: 22-23-2041
+      footprint: Sequoia:J_FAN
+      variant: DNP
+      dnp: false
+    - pin: '4'
+      net: FAN_PWM
+      mpn: 22-23-2041
+      footprint: Sequoia:J_FAN
+      variant: DNP
+      dnp: false
+  J_MU:
+    ref: J2
+    description: 260-pin DDR4 SO-DIMM socket, STD 8.0 mm
+    mpn: TE Connectivity 2309411-1
+    footprint: Sequoia:J_MU
+    pins:
+    - pin: '1'
+      net: +12V
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: PCIE_E1_TX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PCIE_E1_TX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: PCIE_E1_RX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '7'
+      net: PCIE_E1_RX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: PCIE_E2_TX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: PCIE_E2_TX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: PCIE_E2_RX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: PCIE_E2_RX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: PCIE_E3_TX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: PCIE_E3_TX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: PCIE_E3_RX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: PCIE_E3_RX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: PCIE_E4_TX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: PCIE_E4_TX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: PCIE_E4_RX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: PCIE_E4_RX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: PCIE_M2M_TX0_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: PCIE_M2M_TX0_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: PCIE_M2M_TX1_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '25'
+      net: PCIE_M2M_TX1_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '26'
+      net: PCIE_M2M_RX1_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '28'
+      net: PCIE_M2E_TX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '30'
+      net: PCIE_M2E_RX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '38'
+      net: REFCLK0_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '39'
+      net: REFCLK0_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '44'
+      net: REFCLK4_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '46'
+      net: CLKREQ3_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '47'
+      net: CLKREQ4_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '50'
+      net: SLP_S3_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '51'
+      net: SLP_S4_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '53'
+      net: MU_PWRBTN_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '54'
+      net: MU_SYS_RESET_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '55'
+      net: MU_SMB_SDA
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '56'
+      net: MU_SMB_SCL
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '57'
+      net: MU_UART0_TX
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '59'
+      net: MU_UART1_TX
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '60'
+      net: MU_UART1_RX
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '61'
+      net: HDA_BCLK
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '62'
+      net: HDA_SYNC
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '63'
+      net: HDA_SDO
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '64'
+      net: HDA_SDI
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '65'
+      net: HDA_RST_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '69'
+      net: HDMI_D1_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '71'
+      net: DP_LANE0_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '72'
+      net: DP_LANE1_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '74'
+      net: EDP_LANE0_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '75'
+      net: EDP_LANE0_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '76'
+      net: EDP_AUX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '77'
+      net: EDP_AUX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '80'
+      net: GND
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '81'
+      net: USB2_P6_DP
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '82'
+      net: USB2_P6_DM
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '84'
+      net: USB2_P7_DM
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '85'
+      net: USB2_P3_DP
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '86'
+      net: USB2_P3_DM
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '88'
+      net: USB2_P4_DM
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '89'
+      net: USB2_P8_DP
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '90'
+      net: USB2_P8_DM
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '91'
+      net: USB3_RX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '92'
+      net: USB3_RX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '93'
+      net: USB3_TX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '94'
+      net: USB3_TX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '95'
+      net: USB3_P2_RX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '96'
+      net: USB3_P2_RX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '97'
+      net: USB3_P2_TX_P
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '98'
+      net: USB3_P2_TX_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '99'
+      net: UIM1_VCC
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '100'
+      net: UIM1_RST
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '101'
+      net: UIM1_CLK
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '103'
+      net: UIM2_VCC
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '104'
+      net: UIM2_RST
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '105'
+      net: UIM2_CLK
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '106'
+      net: UIM2_IO
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '108'
+      net: TPM_CS
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '110'
+      net: TPM_MISO
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '111'
+      net: SATA_TXP
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '112'
+      net: SATA_TXN
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '113'
+      net: FAN_PWM
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '114'
+      net: FAN_TACH
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '116'
+      net: M2_WDISABLE1_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '117'
+      net: M2_WDISABLE2_N
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '118'
+      net: VBAT_RTC
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '119'
+      net: GND
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+    - pin: '120'
+      net: GND
+      mpn: TE Connectivity 2309411-1
+      footprint: Sequoia:J_MU
+      variant: ALL
+      dnp: false
+  J_M2M:
+    ref: J3
+    description: M.2 M-key 2280 socket, PCIe 3.0 x2 NVMe
+    mpn: TE 2309407-1
+    footprint: Sequoia:J_M2M
+    pins:
+    - pin: '1'
+      net: +3V3
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: +3V3
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: GND
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: PERST_NVME
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: M2M_CLKREQ_N
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '8'
+      net: NVME_LED_N
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '9'
+      net: PCIE_M2M_TX0_P
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '10'
+      net: PCIE_M2M_TX0_N
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '11'
+      net: PCIE_M2M_RX0_P
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '12'
+      net: PCIE_M2M_RX0_N
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '13'
+      net: PCIE_M2M_TX1_P
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '14'
+      net: PCIE_M2M_TX1_N
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '15'
+      net: PCIE_M2M_RX1_P
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '16'
+      net: PCIE_M2M_RX1_N
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '17'
+      net: REFCLK4_P
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '18'
+      net: REFCLK4_N
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '19'
+      net: I2C0_SCL
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '20'
+      net: I2C0_SDA
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '21'
+      net: +3V3
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '22'
+      net: +3V3
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '23'
+      net: GND
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+    - pin: '24'
+      net: GND
+      mpn: TE 2309407-1
+      footprint: Sequoia:J_M2M
+      variant: ALL
+      dnp: false
+  J_M2E:
+    ref: J4
+    description: M.2 E-key 2230 socket, PCIe x1 + USB2 (Wi-Fi 6E/BT)
+    mpn: TE 2309409-1
+    footprint: Sequoia:J_M2E
+    pins:
+    - pin: '1'
+      net: +3V3
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: PCIE_M2E_TX_P
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: PCIE_M2E_TX_N
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: PCIE_M2E_RX_P
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: PCIE_M2E_RX_N
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: REFCLK_E_P
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '9'
+      net: REFCLK_E_N
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: USB2_P4_DP
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: USB2_P4_DM
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: M2_WDISABLE1_N
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '13'
+      net: +3V3
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+    - pin: '14'
+      net: GND
+      mpn: TE 2309409-1
+      footprint: Sequoia:J_M2E
+      variant: FULL
+      dnp: false
+  J_M2B:
+    ref: J5
+    description: M.2 B-key 3052 socket, USB2 + dual SIM (5G/LTE)
+    mpn: TE 2309406-1
+    footprint: Sequoia:J_M2B
+    pins:
+    - pin: '1'
+      net: +3V3_5G
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: GND
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: USB2_P3_DP
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: USB2_P3_DM
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: M2_WDISABLE2_N
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: UIM1_VCC
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '7'
+      net: UIM1_RST
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '8'
+      net: UIM1_CLK
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '10'
+      net: UIM2_VCC
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '11'
+      net: UIM2_RST
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '12'
+      net: UIM2_CLK
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '13'
+      net: UIM2_IO
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '14'
+      net: +3V3_5G
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+    - pin: '15'
+      net: GND
+      mpn: TE 2309406-1
+      footprint: Sequoia:J_M2B
+      variant: FULL
+      dnp: false
+  J_SIM1:
+    ref: J6
+    description: nano-SIM push-push
+    mpn: Molex 104224-0820
+    footprint: Sequoia:J_SIM1
+    pins:
+    - pin: '1'
+      net: UIM1_VCC
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM1
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: UIM1_RST
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM1
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: UIM1_CLK
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM1
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM1
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: UIM1_IO
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM1
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: +3V3_5G
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM1
+      variant: FULL
+      dnp: false
+  J_SIM2:
+    ref: J7
+    description: nano-SIM push-push
+    mpn: Molex 104224-0820
+    footprint: Sequoia:J_SIM2
+    pins:
+    - pin: '1'
+      net: UIM2_VCC
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM2
+      variant: FULL
+      dnp: false
+    - pin: '2'
+      net: UIM2_RST
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM2
+      variant: FULL
+      dnp: false
+    - pin: '3'
+      net: UIM2_CLK
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM2
+      variant: FULL
+      dnp: false
+    - pin: '4'
+      net: GND
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM2
+      variant: FULL
+      dnp: false
+    - pin: '5'
+      net: UIM2_IO
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM2
+      variant: FULL
+      dnp: false
+    - pin: '6'
+      net: +3V3_5G
+      mpn: Molex 104224-0820
+      footprint: Sequoia:J_SIM2
+      variant: FULL
+      dnp: false
+  J_SWD:
+    ref: J27
+    description: BMC SWD Tag-Connect footprint (no part)
+    mpn: TC2030-IDC-NL
+    footprint: Sequoia:J_SWD
+    pins:
+    - pin: '3'
+      net: BMC_NRST
+      mpn: TC2030-IDC-NL
+      footprint: Sequoia:J_SWD
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: GND
+      mpn: TC2030-IDC-NL
+      footprint: Sequoia:J_SWD
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: BMC_SWO
+      mpn: TC2030-IDC-NL
+      footprint: Sequoia:J_SWD
+      variant: ALL
+      dnp: false
+  JP_P9_1:
+    ref: J24
+    description: COM pin-9 select 2x3 header
+    mpn: TSW-103-07-G-D
+    footprint: Sequoia:JP_P9_1
+    pins:
+    - pin: '1'
+      net: RI_COM1
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_1
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: COM1_P9
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_1
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: P9_5V_1
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_1
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: COM1_P9
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_1
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: P9_12V_1
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_1
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: COM1_P9
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_1
+      variant: ALL
+      dnp: false
+  JP_P9_2:
+    ref: J25
+    description: COM pin-9 select 2x3 header
+    mpn: TSW-103-07-G-D
+    footprint: Sequoia:JP_P9_2
+    pins:
+    - pin: '1'
+      net: RI_COM2
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_2
+      variant: ALL
+      dnp: false
+    - pin: '2'
+      net: COM2_P9
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_2
+      variant: ALL
+      dnp: false
+    - pin: '3'
+      net: P9_5V_2
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_2
+      variant: ALL
+      dnp: false
+    - pin: '4'
+      net: COM2_P9
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_2
+      variant: ALL
+      dnp: false
+    - pin: '5'
+      net: P9_12V_2
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_2
+      variant: ALL
+      dnp: false
+    - pin: '6'
+      net: COM2_P9
+      mpn: TSW-103-07-G-D
+      footprint: Sequoia:JP_P9_2
+      variant: ALL
+      dnp: false

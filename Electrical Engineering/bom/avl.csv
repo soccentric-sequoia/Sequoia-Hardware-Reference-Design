@@ -1,0 +1,124 @@
+MPN,Manufacturer,Alt MPN,Description
+3034,Keystone,,CR2032 SMT coin cell holder
+EEE-FK1V471P,Panasonic,,VIN bulk polymer 470 uF 35 V
+GRM155R71E104KE14D,Murata,,100nF C
+GRM31CR61C226KE15L,Murata,,22uF C
+GRM32ER71E476KA12L,Murata,,47uF C
+GRM155R71C103KA01D,Murata,,10nF C
+GRM31CR71E106KA12L,Murata,,10uF C
+GRM155R61C224KA12D,Murata,,220nF C
+GRM1555C1H220JA01D,Murata,,22pF C
+GRM155R71C104KA88D,Murata,,100nF C
+RC0402JR-070RL,Yageo,,0R C
+GRM155R71H102KA01D,Murata,,1nF C
+GRM188R71C105KA12D,Murata,,1uF C
+MBR0540T1G,onsemi,,+24V boost rectifier
+SMBJ30A,Littelfuse,,Drawer TVS
+—,—,,Mini-ITX mounting hole
+PJ-063BH,CUI Devices,,"12-24 V DC locking 5.5/2.5 mm barrel jack, >= 10 A"
+TE Connectivity 2309411-1,TE Connectivity,,"260-pin DDR4 SO-DIMM socket, STD 8.0 mm"
+TE 2309407-1,TE Connectivity,,"M.2 M-key 2280 socket, PCIe 3.0 x2 NVMe"
+TE 2309409-1,TE Connectivity,,"M.2 E-key 2230 socket, PCIe x1 + USB2 (Wi-Fi 6E/BT)"
+TE 2309406-1,TE Connectivity,,"M.2 B-key 3052 socket, USB2 + dual SIM (5G/LTE)"
+Molex 104224-0820,Molex,,nano-SIM push-push
+7498211122,Wurth Elektronik,,2x1 stacked 2.5G RJ45 magjack with LEDs
+692122030100,Wurth Elektronik,,2x stacked USB-A 3.2 Gen2 receptacle
+USB4105-GF-A,GCT,,USB-C receptacle: USB 2.0 + 5 V/3 A source
+TSW-105-07-G-D,Samtec,,Intel USB 2.0 front header 2x5
+B5B-XH-A,JST,,Touch panel USB header 1x5
+TSW-104-07-G-D,Samtec,,Powered-USB internal 2x4 header (USB2 + 12 V + 5 V)
+DPHDMI-ITX-1,Lotes,,Stacked DP 1.4 over HDMI 2.0 combo receptacle
+20455-040E-12,I-PEX,,eDP 1.4 40-pin kiosk panel connector
+SJ-3523-SMT,CUI,,3.5 mm line-out jack on front edge
+B4B-XH-A,JST,,Speaker header 1x4
+189-009-613R571,Norcomp,,Stacked dual DE-9 male COM1 (lower) / COM2 (upper)
+TSW-103-07-G-D,Samtec,,COM pin-9 select 2x3 header
+RJHSE-5381-06,Amphenol,,Cash drawer RJ12 6P6C shielded
+TC2030-IDC-NL,Tag-Connect,,BMC SWD Tag-Connect footprint (no part)
+TSW-104-07-G-S,Samtec,,Isolated CAN-FD 1x4 header
+"MC 1,5/10-G-3,5",Phoenix Contact,,"10-pos pluggable field terminal (DI1-4, DO1-4)"
+22-23-2041,Molex,,4-pin PWM fan header (DNP in Sequoia case)
+XFL4020-103MEB,Coilcraft,,LMR36506 10 uH inductor
+XAL1510-472MEB,Coilcraft,,LM5177 4.7 uH 18 A inductor
+XFL4020-222MEB,Coilpower,,+5V_USB buck inductor
+XFL4020-472MEB,Coilcraft,,+3V3_LAN inductor
+LTST-S270KGKT,Lite-On,,Side-view green 0603 LED
+LTST-S270AKT,Lite-On,,Side-view amber 0603 LED
+BSC028N06NS,Infineon,,60 V N-MOSFET ideal diode FET
+BSC040N04LSG,Infineon,,40 V LM5177 power MOSFET
+BSS138,onsemi,,Open-drain control FET
+WSL2512R0051FEA,Vishay,,LM5069 current sense 5.1 mOhm
+WSL2512R0020FEA,Vishay,,"INA238 shunt 2 mOhm,LM5177 14 A peak current sense"
+RC0402FR-07100KL,Yageo,,100k R
+RC0402FR-0743K2L,Yageo,,43k2 R
+RC0402FR-074R7L,Yageo,,Gate resistor
+RC0402FR-079K09L,Yageo,,9k09 R
+RC0402FR-0724K9L,Yageo,,24k9 R
+RC0402FR-0760K4L,Yageo,,60k4 R
+RC0402FR-0732K4L,Yageo,,32k4 R
+RC0402FR-074K32L,Yageo,,4k32 R
+RC0402FR-0733RL,Yageo,,33R R
+RC0402FR-0710KL,Yageo,,10k R
+RC0402FR-074K7L,Yageo,,4.7k R
+RC0402FR-071KL,Yageo,,1k R
+RC0402FR-075K1L,Yageo,,5.1k R
+RC0402FR-0722KL,Yageo,,22k R
+RC0402FR-07100RL,Yageo,,100R R
+RC0402FR-07120RL,Yageo,,120R R
+PTS645VH39-2 LFS,C&K,,R/A tactile switch
+TestPoint,—,,Test point VIN_RAW
+LM74700QDBVRQ1,TI,,"Ideal diode controller, reverse input protection"
+LM5069MM-1,TI,,"Hot-swap controller, 9.5 A limit, OV 30.5 V"
+INA238AIDGSR,TI,,"Input power monitor, ALERT at 100 W"
+LMR36506RFRPER,TI,,64 V 0.6 A +3V3_SB always-on buck
+LM5177RGYR,TI,,"Buck-boost controller for +12V Mu supply, 12 A"
+LM61495RPHR,TI,,+5V_USB synchronous buck regulator
+LM61460AASRJRR,TI,,+5V_SYS synchronous buck regulator
+TPS62933DRLR,TI,,+3V3_LAN 3 A buck for the i226 rail
+TPS62133RGTR,TI,,+3V3_5G 3 A buck for the 5G module (FULL)
+TPS61378QWRTERQ1,TI,,+24V_DRW drawer boost converter
+SN74LVC1G11DBVR,TI,,AND of rail power-good signals
+TPS3808G01DBVR,TI,,100 ms power-good delay TPS3808
+SN74LVC1G08DBVR,TI,,PERST# AND gate
+TCA9617BDGKR,TI,,I2C level translator for Mu SMBus
+24AA02E48T-I/OT,Microchip,,Board-ID EEPROM on i2c-0
+TMP1075DR,TI,,Board temperature sensor 0x48
+9DBL411BGLFT,Renesas,,PCIe REFCLK 1:4 fan-out for the four i226-V
+i226-V,Intel,,2.5GbE controller i226-V #1 (LAN1)
+W25Q16JVSNIQ,Winbond,,i226 SPI NVM 16 Mbit
+USB2514BI-AEZG,Microchip,,"USB 2.0 hub #1 (front ports, touch, powered USB)"
+TPD4EUSB30DQAR,TI,,USB3 port 1 ESD array
+TPS25821DSSR,TI,,USB-C 5 V/3 A source controller (USB 2.0 data only)
+TPS2553DBVR,TI,,Current-limited USB VBUS switch
+TPS25940ARVCR,TI,,J_PUSB 12 V 1.5 A current-limited switch
+TPD12S521DBTR,TI,,"HDMI ESD, level-shift and 5 V current limit"
+TPD4E05U06DQAR,TI,,DisplayPort lane ESD
+TPS22918DBVR,TI,,eDP panel 3.3 V 0.5 A switch
+ALC897,Realtek,,HD Audio codec AL C897
+TPA3138D2PWPR,TI,,2x 10 W class-D speaker amplifier
+SN74AXC4T774RSVR,TI,,Ioff level shifter Mu UART1 to COM1
+MAX3243EIPWR,TI,,RS-232 COM1 transceiver
+FT231XQ-R,FTDI,,USB-UART COM2 bridge
+XR21B1422IL40TR-F,MaxLinear,,Dual USB-UART for COM3/COM4
+MAX3160EEAP+,ADI,,Multiprotocol RS-232/422/485 COM3 transceiver
+TPS1H100AQPWPRQ1,TI,,COM pin-9 12 V 0.5 A high-side switch
+DRV8803PWPR,TI,,Cash drawer solenoid driver
+STM32G0B1CET6,STMicroelectronics,,"STM32G0B1 BMC: sequencing, watchdog, CAN-FD, LEDs"
+ISOW1044DFMR,TI,,Isolated CAN-FD transceiver with isolated power
+AQY212EH,Panasonic,,CAN 120R termination photo-MOS
+PESD2CANFD27V-TR,Nexperia,,CAN ESD protection
+"PCA9535PW,118",NXP,,16-bit I/O expander on BMC I2C2
+ISO1212DBQR,TI,,Isolated 24 V digital input DI1/DI2
+TPL7407LPWR,TI,,4-channel sinking digital output driver
+TLV75533PDBVR,TI,,+3V3_SVC LDO from service VBUS (always available)
+FT4232HQ-REEL,FTDI,,FT4232H service bridge
+93LC56B-I/SN,Microchip,,FT4232H configuration EEPROM
+SLB9672VU20,Infineon,,Discrete TPM 2.0 (DNP option; Intel PTT default)
+SMBJ33A,Littelfuse,,DC input bidirectional TVS 33 V
+SMTSO-M2-5.5,PEM,,SMT M2 standoff
+PESD5V0S1BL,Nexperia,,Button ESD protection
+ABM3B-25.000MHZ-B2-T,Abracon,,25 MHz ±30 ppm crystal
+ABM3B-24.000MHZ-B2-T,Abracon,,24 MHz hub crystal
+ABM3B-24.576MHZ-B2-T,Abracon,,Codec 24.576 MHz crystal
+ABM3B-8.000MHZ-B2-T,Abracon,,BMC 8 MHz crystal
+ABM3B-12.000MHZ-B2-T,Abracon,,FT4232H 12 MHz crystal

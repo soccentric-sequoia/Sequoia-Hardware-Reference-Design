@@ -1,0 +1,243 @@
+# soccentric-sequoia — EE/ME interface contract (single source of truth for geometry)
+# Product: Sequoia rev-A x86 edge appliance: Mini-ITX carrier for the LattePanda Mu (260-pin SO-DIMM module).
+# Units mm. Origin = PCB lower-left corner (FRONT-left, seen from the top), PCB bottom face Z = 0, PCB top Z = 1.6.
+# REAR edge (Y = 170) = Mini-ITX I/O-shield edge. FRONT edge (Y = 0) = front-panel side.
+# The enclosure uses the SAME frame (case block below), so no board offset has to be retyped by the ME (ISS-012/053).
+# Schema 2 (review 2026-12-08): every placed item has a body size and a height; openings carry a shape, a rule
+# and a cut-out size; keep-outs list their members; the case envelope, bonding map, antennas, cable exit and the
+# pad stack-ups live here, not in ME params. The YAML covers the contract-critical subset of placements;
+# tools/check_placement.py reports the number of PCB footprints that the YAML does not cover.
+schema_version: 2
+product: Sequoia
+revision: A
+board:
+  width: 170.0
+  height: 170.0
+  thickness: 1.6
+  thickness_tol: 0.16
+  layers: 8
+  form_factor: "Mini-ITX (Mini-ITX Addendum v2.0)"
+  component_height_max_bottom: 2.5     # ⚠ verify against the Mini-ITX Addendum bottom-side limit (ATX: 0.1 in = 2.54)
+  min_web: 1.2                         # minimum metal between two openings after clearance (0.5 mm shield / 1.5 mm panel)
+  opening_clearance: {machined_or_stamped_metal: 0.30, moulded: 0.50, printed_prototype: 0.40}   # per side, ME §D; one rule (ISS-023)
+height_zones:   # first matching zone (by part centre) wins; the case limit below also applies everywhere (ISS-051)
+  - {name: "ITX front strip",       x1: 0.0,  y1: 0.0,   x2: 170.0, y2: 15.0,  max: 16.0}
+  - {name: "ITX CPU zone (Mu)",     x1: 50.0, y1: 55.0,  x2: 130.0, y2: 122.0, max: 57.0}
+  - {name: "ITX rear I/O zone",     x1: 0.0,  y1: 150.5, x2: 170.0, y2: 170.0, max: 42.2}
+  - {name: "ITX general",           x1: 0.0,  y1: 0.0,   x2: 170.0, y2: 170.0, max: 38.0}
+  # ⚠ The Addendum also has a 39 mm zone; its outline is placed from the Addendum figure at phase 1. 38.0 is applied
+  # there meanwhile, which is the conservative value.
+case_height_limit_top: 42.0            # top_inner_z_above_pcb_top 43.0 minus 1.0 component-to-lid clearance (ME §D)
+mounting_holes:
+  # Mini-ITX pattern 157.48 x 154.94 (6.2 x 6.1 in) verified against a published Mini-ITX board drawing (review §5).
+  # #6-32 is the ITX standard: 6-32 standoffs in our tray too (ISS-045). Board screws pass through the TopHeatsink
+  # bosses, so the board is clamped between boss and standoff and the PCB top is the pedestal datum (ME §4).
+  - {ref: H1, kind: itx, x: 6.35,   y: 4.90,   drill: 3.96, pad: 6.35, net: GND_CHASSIS, keepout_radius: 4.6, screw: "#6-32 UNC x 50 pan, from the top through the TopHeatsink boss"}
+  - {ref: H2, kind: itx, x: 163.83, y: 4.90,   drill: 3.96, pad: 6.35, net: GND_CHASSIS, keepout_radius: 4.6, screw: "#6-32 UNC x 50 pan, from the top through the TopHeatsink boss"}
+  - {ref: H3, kind: itx, x: 6.35,   y: 159.84, drill: 3.96, pad: 6.35, net: GND_CHASSIS, keepout_radius: 4.6, screw: "#6-32 UNC x 50 pan, from the top through the TopHeatsink boss"}
+  - {ref: H4, kind: itx, x: 163.83, y: 159.84, drill: 3.96, pad: 6.35, net: GND_CHASSIS, keepout_radius: 4.6, screw: "#6-32 UNC x 50 pan, from the top through the TopHeatsink boss"}
+  # Module retention and M.2 standoffs (ISS-020). SMT standoffs, net GND. ST_MU* positions ⚠ from the Mu drawing.
+  - {ref: ST_MU1, kind: smt_standoff, x: 59.0,  y: 116.5, drill: 0.0, pad: 5.0, net: GND, keepout_radius: 2.5, height: 5.5, height_tol: 0.1, thread: M2, part: "PEM SMTSO-M2 family, 5.5 mm ⚠ orderable length at phase 2", note: "Mu far-edge notch ⚠"}
+  - {ref: ST_MU2, kind: smt_standoff, x: 120.6, y: 116.5, drill: 0.0, pad: 5.0, net: GND, keepout_radius: 2.5, height: 5.5, height_tol: 0.1, thread: M2, part: "PEM SMTSO-M2 family, 5.5 mm ⚠", note: "Mu far-edge notch ⚠"}
+  - {ref: ST_M2M, kind: smt_standoff, x: 98.0,  y: 26.0,  drill: 0.0, pad: 5.0, net: GND, keepout_radius: 2.5, height: 2.5, height_tol: 0.1, thread: M2, part: "M.2 standoff matched to the J_M2M seating height ⚠ (2.5 placeholder, set from the socket drawing at phase 2)"}
+  - {ref: ST_M2E, kind: smt_standoff, x: 142.0, y: 26.0,  drill: 0.0, pad: 5.0, net: GND, keepout_radius: 2.5, height: 2.5, height_tol: 0.1, thread: M2, part: "matched to J_M2E ⚠"}
+  - {ref: ST_M2B, kind: smt_standoff, x: 146.0, y: 114.0, drill: 0.0, pad: 5.0, net: GND, keepout_radius: 2.5, height: 2.5, height_tol: 0.1, thread: M2, part: "matched to J_M2B ⚠"}
+io_shield:
+  # ATX/ITX aperture 158.75 x 44.45. Z datum: the review states the ATX drawing dimensions the aperture from the
+  # component side; z_bottom is therefore given from the PCB TOP (⚠ confirm against the Addendum figure at phase 1).
+  # The cavity (case.top_inner_z_above_pcb_top 43.0) is sized so that the aperture fits under EITHER datum:
+  # top at 42.21 above the PCB top (component-side datum) or 40.61 (PCB-bottom datum) (ISS-024).
+  window: {x1: 5.6, x2: 164.4, z_bottom_from_pcb_top: -2.24, height: 44.45, z_top_from_pcb_top: 42.21}
+  shield: {part: IOShield, material: "0.5 mm stainless 1.4301, stamped, spring fingers to every connector shell", thickness: 0.5, plane_y: [170.5, 171.0]}
+  rule: "Rear panel carries ONLY the standard window; every connector opening is in the stamped IOShield (ISS-028)"
+module:
+  ref: J_MU
+  module: "LattePanda Mu DFR1147 (Intel N100, 16 GB LPDDR5, 64 GB eMMC); DFR1149 (N305, 16 GB) supported for power and thermal"
+  socket: {mpn: "TE Connectivity 2309411-1", type: "260-pin DDR4 SO-DIMM, STANDARD (STD) orientation - RVS sockets are forbidden by DFRobot", height: 8.0, x: 89.8, y: 58.5, body_w: 78.0, body_d: 7.0, note: "body_w/body_d ⚠ from the TE drawing"}
+  standoff_height: 5.5                 # DFRobot table: 8.0 mm socket -> 5.5 mm standoff, +/-0.1 (ISS-019)
+  standoff_tol: 0.1
+  module_pcb_t: 1.0                    # ⚠ measured on the received module (tol +/-0.1)
+  module_pcb_t_tol: 0.1
+  pad_top_above_module_pcb: 1.55       # DFRobot edge-connector guide "Mechanical Specs"
+  top_component_max_above_module_pcb: 3.0
+  outline: {x: 55.0, y: 60.0, w: 69.6, h: 60.0, note: "module lies flat; socket edge at y 60, module extends +Y to y 120"}
+  heatsink_contact: {x: 89.8, y: 92.0, w: 40.0, h: 40.0, top_z_from_pcb_top: 8.05, note: "8.05 = 5.5 + 1.0 + 1.55 (ISS-009). w/h ⚠: replace with the thermal-pad outline from the Mu drawing minus 0.5 per side; the pedestal must not exceed it"}
+  component_envelope_top_z_from_pcb_top: 9.5   # 5.5 + 1.0 + 3.0: nothing of the case below 9.5 + 1.0 over the module outside the pad
+  latch_envelopes:
+    - {x1: 48.8,  y1: 55.0, x2: 55.0,  y2: 68.0}
+    - {x1: 124.6, y1: 55.0, x2: 130.8, y2: 68.0}
+case:   # enclosure envelope in the board frame (ISS-012/025/053). ME params read these; nothing is retyped.
+  concept: "fanless aluminium case: TopHeatsink (6063 extrusion, inverted U with 5.0 side walls, fins along Y, pedestals) + BaseTray (sheet metal, #6-32 ITX standoffs) + FrontPanel + RearPanel (standard ITX window only) + stamped IOShield + CableExitPlate in the left side wall. The board also mounts in third-party Mini-ITX chassis (holes + I/O shield) powered by the external 12-24 V adapter; there is no ATX PSU input (ISS-018)"
+  inner_x_min: -3.0
+  inner_x_max: 173.0
+  inner_y_min: -1.0                    # FrontPanel inner face
+  inner_y_max: 171.0                   # RearPanel inner face (IOShield 170.5-171.0 lies against it)
+  board_front_gap: 1.0
+  board_rear_gap: 1.0
+  side_wall_t: 5.0
+  panel_t: 1.5
+  tray_t: 1.2
+  pcb_bottom_z_above_tray: 6.35
+  top_inner_z_above_pcb_top: 43.0      # >= 42.21 aperture top + 0.79 (ISS-024)
+  top_t: 4.0
+  fin_h: 16.0
+  fin_t: 2.0
+  fin_pitch: 7.0
+  envelope: {x_min: -8.0, x_max: 178.0, y_min: -2.5, y_max: 172.5, z_min: -7.55, z_max: 64.6, size: "186.0 x 175.0 x 72.15 (X x Y x Z incl. fins, without feet)"}
+  bonding:   # ISS-027
+    gasket: "fabric-over-foam EMI gasket, 5 x 3 mm, 30-50 % compression, on the top/tray joints and both panel joints (masked faces)"
+    top_tray_screws_per_side: 5        # two long side joints of 175: pitch 43.75 <= 45
+    pitch_max: 45.0
+    panel_screws_each: 4               # 2 to the tray + 2 to the top per panel; panel joints <= 45 along 176 with the gasket
+    board_screws: 4                    # H1-H4, also bond GND_CHASSIS to the top and the tray
+  ingress: "IP40 with every port mated or capped (dust caps in the accessory kit) and the CableExitPlate grommets fitted or blanked (ISS-054)"
+rear_io:   # Y = 170 edge, facing +Y, through the IOShield. x = body centre. body_d = body depth from its mating face back
+           # into the board. height above PCB top, z_bottom 0 = on PCB top. cutout = IOShield opening (body + 0.30/side).
+           # max_recess = mating face behind the RearPanel outer face (Y 172.5) that still lets the plug mate fully ⚠ per drawing.
+  - {ref: J_DCIN,   desc: "12-24 V DC in, locking 5.5/2.5 barrel, rated >= 10 A (above the 9.5 A LM5069 limit, ISS-016)", mpn: "locking 5.5/2.5 R/A barrel rated >= 10 A ⚠ one orderable PN at phase 2 with its current rating", x: 16.0,  body_w: 9.0,  body_d: 14.5, height: 11.0, z_bottom: 0.0, overhang: 1.0, facing: "+Y", cutout_shape: rect, cutout_w: 9.6,  cutout_h: 11.6, rule: body, max_recess: 3.0, mate: barrel_5525_locking, label: "12-24V DC"}
+  - {ref: J_ETH12,  desc: "2x 2.5GbE (i226 #1 lower = LAN1, #2 upper = LAN2), stacked 2x1 RJ45 magjack with LEDs", mpn: "Würth 7498211122 ⚠ (2x1 stacked 2.5G)", x: 31.25, body_w: 16.5, body_d: 21.3, height: 25.4, z_bottom: 0.0, overhang: 2.0, facing: "+Y", cutout_shape: rect, cutout_w: 17.1, cutout_h: 26.0, rule: body, max_recess: 3.0, mate: rj45, label: "LAN1 LAN2"}
+  - {ref: J_ETH34,  desc: "2x 2.5GbE (i226 #3 lower = LAN3, #4 upper = LAN4)", mpn: "Würth 7498211122 ⚠", x: 50.25, body_w: 16.5, body_d: 21.3, height: 25.4, z_bottom: 0.0, overhang: 2.0, facing: "+Y", cutout_shape: rect, cutout_w: 17.1, cutout_h: 26.0, rule: body, max_recess: 3.0, mate: rj45, label: "LAN3 LAN4"}
+  - {ref: J_USB3A,  desc: "2x USB 3.2 Gen2 type A stacked (HSIO0 = USB3 #1 lower, HSIO1 = USB3 #2 upper; upper port is also the Intel DCI/DbC port)", mpn: "Würth 692122030100 ⚠ (stacked USB 3.x A)", x: 68.25, body_w: 14.5, body_d: 17.2, height: 16.0, z_bottom: 0.0, overhang: 1.5, facing: "+Y", cutout_shape: rect, cutout_w: 15.1, cutout_h: 16.6, rule: body, max_recess: 2.0, mate: usba, label: "USB 10G"}
+  - {ref: J_USBC,   desc: "USB-C: USB 2.0 data + 5 V/3 A source (TPS25821); no SuperSpeed, no DP alt mode (DV-2, ISS-001/033)", mpn: "GCT USB4105-GF-A ⚠ (USB 2.0 Type-C receptacle)", x: 82.5, body_w: 9.0, body_d: 7.4, height: 3.3, z_bottom: 0.0, overhang: 1.0, facing: "+Y", cutout_shape: rect, cutout_w: 9.6, cutout_h: 3.9, rule: body, max_recess: 2.5, mate: usbc, label: "USB-C"}
+  - {ref: J_DPHDMI, desc: "stacked DisplayPort 1.4 (upper, DDI-B) over HDMI 2.0 (lower, DDI-A) combo receptacle; replaces the separate J_DP and J_HDMI, which could not fit beside J_COM (ISS-022)", mpn: "stacked DP-over-HDMI R/A combo receptacle (Foxconn / Lotes ITX class) ⚠ one orderable PN with drawing at phase 2", x: 99.0, body_w: 19.0, body_d: 15.0, height: 15.6, z_bottom: 0.0, overhang: 1.0, facing: "+Y", cutout_shape: rect, cutout_w: 19.6, cutout_h: 16.2, rule: body, max_recess: 2.0, mate: dp_over_hdmi, label: "DP / HDMI"}
+  - {ref: J_COM,    desc: "Dual stacked DE-9 male: COM1 lower (ttyS1), COM2 upper (ttyUSB0 via FT231X); pin 9 = RI / 5 V / 12 V by a 2x3 shunt header per port (EE §9)", mpn: "Norcomp 189-009-613R571 ⚠ (stacked DE-9 M/M, 4-40 jack screws)", x: 126.5, body_w: 31.0, body_d: 15.0, height: 25.0, z_bottom: 0.0, overhang: 2.5, facing: "+Y", cutout_shape: rect, cutout_w: 31.6, cutout_h: 25.6, rule: body, max_recess: 1.0, mate: de9_jackscrew, label: "COM1 / COM2"}
+  - {ref: J_CD,     desc: "Cash drawer RJ12 6P6C shielded (12/24 V solenoid, drawer-open sense)", mpn: "shielded RJ12 6P6C R/A (Amphenol RJHSE family) ⚠ one 6P6C PN at phase 2", x: 151.0, body_w: 13.0, body_d: 16.0, height: 11.5, z_bottom: 0.0, overhang: 1.5, facing: "+Y", cutout_shape: rect, cutout_w: 13.6, cutout_h: 12.1, rule: body, max_recess: 3.0, mate: rj12, label: "DRAWER"}
+front_edge:   # Y = 0 edge, facing -Y, through the FrontPanel. overhang < 0 = body recessed behind the board edge and reached
+              # by a ButtonCap plunger (ISS-064). z_center above PCB top. cutout = FrontPanel opening.
+  - {ref: SW_PWR,  desc: "Power button, R/A tact, actuated through the ButtonCap", mpn: "C&K PTS645VH39-2 LFS ⚠", x: 16.0, body_w: 6.0, body_d: 7.0, height: 3.5, z_center: 1.75, overhang: -1.0, facing: "-Y", actuation: "+Y (plunger pushes toward the board)", cutout_shape: circle, cutout_d: 8.0, rule: buttoncap, label: "POWER"}
+  - {ref: LED_PWR, desc: "power LED, side-view green", mpn: "side-view 0603 ⚠", x: 26.0, body_w: 2.0, body_d: 1.5, height: 1.5, z_center: 0.75, overhang: 0.0, facing: "-Y", emits: "-Y", cutout_shape: circle, cutout_d: 2.1, rule: light_pipe, label: "PWR"}
+  - {ref: LED_SYS, desc: "system LED, side-view (BMC-driven, manifest bmc LED)", mpn: "side-view 0603 ⚠", x: 34.0, body_w: 2.0, body_d: 1.5, height: 1.5, z_center: 0.75, overhang: 0.0, facing: "-Y", emits: "-Y", cutout_shape: circle, cutout_d: 2.1, rule: light_pipe, label: "SYS"}
+  - {ref: LED_DSK, desc: "storage activity side-view amber (NVMe LED# from J_M2M pin 10 through a FET)", mpn: "side-view 0603 ⚠", x: 42.0, body_w: 2.0, body_d: 1.5, height: 1.5, z_center: 0.75, overhang: 0.0, facing: "-Y", emits: "-Y", cutout_shape: circle, cutout_d: 2.1, rule: light_pipe, label: "DISK"}
+  - {ref: SW_REC,  desc: "Recovery button pinhole (BMC input)", mpn: "C&K PTS645VH39-2 LFS ⚠", x: 52.0, body_w: 6.0, body_d: 7.0, height: 3.5, z_center: 1.75, overhang: -1.0, facing: "-Y", actuation: "+Y (pin through the pinhole)", cutout_shape: circle, cutout_d: 1.5, rule: pinhole, label: "REC"}
+  - {ref: J_LOUT,  desc: "3.5 mm line-out / headphone jack (ALC897 port D) - spec §2 audio jack 1", mpn: "CUI SJ-3523-SMT ⚠ (or equivalent R/A 3.5 mm with switch)", x: 66.0, body_w: 7.0, body_d: 14.0, height: 5.5, z_center: 2.5, overhang: 0.5, facing: "-Y", cutout_shape: circle, cutout_d: 6.5, rule: plug, label: "OUT"}
+  - {ref: J_MIC,   desc: "3.5 mm mic-in jack (ALC897 port C) - spec §2 audio jack 2", mpn: "CUI SJ-3523-SMT ⚠", x: 78.0, body_w: 7.0, body_d: 14.0, height: 5.5, z_center: 2.5, overhang: 0.5, facing: "-Y", cutout_shape: circle, cutout_d: 6.5, rule: plug, label: "MIC"}
+  - {ref: J_SVC,   desc: "Service USB-C 2.0 UFP (Rd 5.1 k on CC1/CC2, VBUS -> +3V3_SVC LDO) -> FT4232H directly (no hub)", mpn: "GCT USB4105-GF-A ⚠", x: 150.0, body_w: 9.0, body_d: 7.4, height: 3.2, z_center: 1.6, overhang: 0.5, facing: "-Y", cutout_shape: rect, cutout_w: 12.95, cutout_h: 7.1, rule: plug, plug: {w: 12.35, h: 6.5}, max_recess: 2.5, label: "SERVICE"}
+antennas:   # FULL only; STD ships the same FrontPanel with blanking plugs (ISS-029). On the FrontPanel, above the front items.
+  # z_center above PCB top. Pitch 15.0 >= wrench envelope 14.0. Cable bend radius >= 15.
+  - {ref: ANT1, use: "Wi-Fi main (J_M2E)", type: RP-SMA bulkhead, panel: FrontPanel, x: 70.0,  z_center: 30.0, hole_d: 6.5, nut_af: 8.0, wrench_env: 14.0, variant: FULL}
+  - {ref: ANT2, use: "Wi-Fi aux (J_M2E)",  type: RP-SMA bulkhead, panel: FrontPanel, x: 85.0,  z_center: 30.0, hole_d: 6.5, nut_af: 8.0, wrench_env: 14.0, variant: FULL}
+  - {ref: ANT3, use: "WWAN main (J_M2B)",  type: SMA bulkhead,    panel: FrontPanel, x: 100.0, z_center: 30.0, hole_d: 6.5, nut_af: 8.0, wrench_env: 14.0, variant: FULL}
+  - {ref: ANT4, use: "WWAN div (J_M2B)",   type: SMA bulkhead,    panel: FrontPanel, x: 115.0, z_center: 30.0, hole_d: 6.5, nut_af: 8.0, wrench_env: 14.0, variant: FULL}
+  - {ref: ANT5, use: "WWAN MIMO3 (J_M2B)", type: SMA bulkhead,    panel: FrontPanel, x: 130.0, z_center: 30.0, hole_d: 6.5, nut_af: 8.0, wrench_env: 14.0, variant: FULL}
+  - {ref: ANT6, use: "WWAN MIMO4 (J_M2B)", type: SMA bulkhead,    panel: FrontPanel, x: 145.0, z_center: 30.0, hole_d: 6.5, nut_af: 8.0, wrench_env: 14.0, variant: FULL}
+  # hole_d 6.5 with D-flat ⚠ from the bulkhead drawing; max panel thickness of the bulkhead >= 1.5 ⚠
+cable_exit:   # ISS-043: cables of the internal kiosk/field connectors leave through the left side wall
+  wall: "-X (TopHeatsink left side wall)"
+  y1: 30.0
+  y2: 110.0
+  z1_from_pcb_top: 14.0
+  z2_from_pcb_top: 28.0
+  plate: "CableExitPlate, 1.5 mm 5052, 4 screws, gasketed, 3x Ø16 holes with split grommets for cables <= 10 mm (blind grommets when unused)"
+  serves: [J_EDP, J_TOUCH, J_COM3, J_COM4, J_CAN, J_DIO, J_PUSB]
+internal_parts:   # size = [X, Y] body incl. pads; height above PCB top; all side top unless noted
+  # Front-panel headers for third-party ITX cases (Intel Front Panel I/O Connectivity Design Guide pinouts)
+  - {ref: J_FP,     desc: "Intel front-panel 2x5 2.54 (PWR_BTN, RESET, PWR_LED, HDD_LED)", x: 95.0,  y: 6.0,   size: [12.7, 5.1], height: 9.0, side: top}
+  - {ref: J_USB2F,  desc: "Intel USB 2.0 front header 2x5 2.54 (USB2514B #1 ports 1/2)", x: 112.0, y: 6.0, size: [12.7, 5.1], height: 9.0, side: top}
+  - {ref: J_AUDF,   desc: "Intel HD Audio front header 2x5 2.54 (ALC897 ports A/B)", x: 129.0, y: 6.0, size: [12.7, 5.1], height: 9.0, side: top}
+  - {ref: U_SVCLDO, desc: "TLV75533 LDO: J_SVC VBUS -> +3V3_SVC", x: 150.0, y: 11.0, size: [3.0, 3.0], height: 1.0, side: top}
+  # Left-edge field/kiosk connectors, all exit through the cable_exit
+  - {ref: J_DIO,    desc: "10-pos 3.5 mm pluggable terminal: DI1-4, DI_COM, DO1-4, DO_GND (ISS-031)", mpn: "Phoenix Contact MC 1,5/10-G-3,5 ⚠", x: 7.0, y: 30.0, size: [8.0, 35.0], height: 9.0, mated_height: 20.0, side: top}
+  - {ref: U_DI1,    desc: "ISO1212 dual isolated 24 V DI (DI1/2), straddles the DI island edge x 12", mpn: "TI ISO1212DBQR", x: 12.0, y: 51.0, size: [5.0, 6.0], height: 1.75, side: top}
+  - {ref: U_DI2,    desc: "ISO1212 dual isolated 24 V DI (DI3/4)", mpn: "TI ISO1212DBQR", x: 12.0, y: 58.0, size: [5.0, 6.0], height: 1.75, side: top}
+  - {ref: U_DO,     desc: "TPL7407L 7-ch low-side driver, 4 used: DO1-4 sinking 30 V / 0.5 A, COM clamp to the external supply", mpn: "TI TPL7407LPWR", x: 19.0, y: 60.0, size: [6.0, 10.0], height: 1.2, side: top}
+  - {ref: J_CAN,    desc: "Isolated CAN-FD 1x4 (CAN_H, CAN_L, GND_ISO, SHLD)", x: 6.0, y: 70.0, size: [3.0, 10.2], height: 9.0, side: top}
+  - {ref: U_CAN,    desc: "ISOW1044 isolated CAN-FD + isolated power, straddles the CAN island edge x 12", mpn: "TI ISOW1044DFMR ⚠", x: 12.0, y: 70.0, size: [7.5, 10.3], height: 2.65, side: top}
+  - {ref: J_COM3,   desc: "COM3 2x5 2.54 (DE-9 IDC order), RS-232/422/485 via MAX3160E", x: 8.0, y: 86.0,  size: [5.1, 12.7], height: 9.0, side: top}
+  - {ref: J_COM4,   desc: "COM4 2x5 2.54 (DE-9 IDC order), RS-232/422/485 via MAX3160E", x: 8.0, y: 100.0, size: [5.1, 12.7], height: 9.0, side: top}
+  - {ref: J_TOUCH,  desc: "USB 2.0 touch header 1x5 (USB2514B #1 port 3)", x: 8.0, y: 113.0, size: [2.6, 12.7], height: 9.0, side: top}
+  - {ref: J_EDP,    desc: "eDP 1.4 40-pin I-PEX 20455-040E + backlight 12 V/EN/PWM, body along X (ISS-021)", mpn: "I-PEX 20455-040E-12 ⚠", x: 40.0, y: 124.5, size: [38.0, 6.0], height: 3.0, side: top, note: "38 x 6 is a reserved envelope ⚠ replaced by the I-PEX drawing size"}
+  # Power
+  - {ref: U_SB,     desc: "LMR36506 +3V3_SB always-on buck (VIN -> 3.3 V 0.6 A)", mpn: "TI LMR36506RFRPER ⚠", x: 14.0, y: 124.0, size: [5.0, 5.0], height: 2.0, side: top}
+  - {ref: U_IN,     desc: "input stage: SMBJ33A, LM74700 + FET, LM5069 + FET + 2 mOhm-class sense, INA238 on the shunt", x: 14.0, y: 137.0, size: [10.0, 18.0], height: 5.0, side: top}
+  - {ref: U_PMON,   desc: "INA238 input power monitor (ALERT = hardware load shed)", mpn: "TI INA238AIDGSR", x: 22.0, y: 147.0, size: [3.0, 3.0], height: 1.1, side: top}
+  - {ref: PS_12V,   desc: "+12V stage: LM5177 + Q1-Q4 + L_12V + R_CS + bulk (12 A cont.)", x: 34.0, y: 102.5, size: [28.0, 25.0], height: 10.0, side: top}
+  - {ref: U_5VU,    desc: "+5V_USB stage: LM61495 + L (10 A part, 7.3 A load)", x: 34.0, y: 80.0, size: [20.0, 14.0], height: 6.0, side: top}
+  - {ref: U_5VS,    desc: "+5V_SYS stage: LM61460 + L (6 A part, 3.7 A load)", x: 34.0, y: 64.0, size: [16.0, 12.0], height: 5.0, side: top}
+  - {ref: U_3V3,    desc: "+3V3 stage: LM61460 + L from VIN (6 A part, 4.6 A load)", x: 34.0, y: 50.0, size: [16.0, 12.0], height: 5.0, side: top}
+  - {ref: U_3V3L,   desc: "+3V3_LAN stage: TPS62933 + L from VIN (S0 or WoL-armed S5)", mpn: "TI TPS62933DRLR ⚠", x: 65.0, y: 141.0, size: [8.0, 8.0], height: 3.0, side: top}
+  - {ref: U_24V,    desc: "+24V_DRW boost TPS61378 + L (drawer 24 V setting)", x: 161.0, y: 130.0, size: [10.0, 10.0], height: 4.5, side: top}
+  # Ethernet, clock, USB, display
+  - {ref: U_ETH1,   desc: "i226-V #1 (LAN1)", mpn: "Intel i226-V ⚠ package size from the Intel datasheet", x: 27.0, y: 135.0, size: [7.0, 7.0], height: 1.0, side: top}
+  - {ref: U_ETH2,   desc: "i226-V #2 (LAN2)", mpn: "Intel i226-V", x: 36.0, y: 135.0, size: [7.0, 7.0], height: 1.0, side: top}
+  - {ref: U_ETH3,   desc: "i226-V #3 (LAN3)", mpn: "Intel i226-V", x: 45.0, y: 135.0, size: [7.0, 7.0], height: 1.0, side: top}
+  - {ref: U_ETH4,   desc: "i226-V #4 (LAN4)", mpn: "Intel i226-V", x: 54.0, y: 135.0, size: [7.0, 7.0], height: 1.0, side: top}
+  - {ref: U_CLKBUF, desc: "PCIe REFCLK fan-out buffer 1:4 for the four i226 (ISS-002)", mpn: "Renesas 9DBL411BGLFT", x: 66.0, y: 126.0, size: [5.0, 5.0], height: 1.0, side: top}
+  - {ref: U_HUBA,   desc: "USB2514BI #1: front header x2, touch, powered USB", mpn: "Microchip USB2514BI-AEZG", x: 78.0, y: 126.0, size: [6.0, 6.0], height: 0.9, side: top}
+  - {ref: U_HUBB,   desc: "USB2514BI #2: FT231X COM2, XR21B1422 COM3/4, STM32 BMC, USB-C data", mpn: "Microchip USB2514BI-AEZG", x: 88.0, y: 126.0, size: [6.0, 6.0], height: 0.9, side: top}
+  - {ref: BT1,      desc: "CR2032 SMT holder, horizontal (Mu RTC)", mpn: "Keystone 3034 ⚠", x: 102.0, y: 133.0, size: [21.0, 21.0], height: 4.2, side: top}
+  - {ref: U_USBC,   desc: "TPS25821 USB-C 5 V/3 A source controller", mpn: "TI TPS25821DSSR ⚠", x: 82.0, y: 146.0, size: [3.0, 3.0], height: 0.8, side: top}
+  - {ref: U_HDMI,   desc: "TPD12S521 HDMI ESD + level shift + 5 V limit", mpn: "TI TPD12S521DBTR", x: 100.0, y: 147.0, size: [9.7, 6.4], height: 1.2, side: top}
+  # Serial / POS
+  - {ref: U_COM1,   desc: "MAX3243E COM1 (Mu UART1 via Ioff buffer)", mpn: "TI MAX3243EIPWR", x: 120.0, y: 140.0, size: [9.7, 6.4], height: 1.2, side: top}
+  - {ref: U_COM2X,  desc: "MAX3243E COM2 (FT231X)", mpn: "TI MAX3243EIPWR", x: 132.0, y: 140.0, size: [9.7, 6.4], height: 1.2, side: top}
+  - {ref: U_FT231X, desc: "FT231XQ USB-UART COM2", mpn: "FTDI FT231XQ-R", x: 132.0, y: 130.0, size: [4.0, 4.0], height: 0.9, side: top}
+  - {ref: U_XR,     desc: "XR21B1422 dual USB-UART COM3/COM4", mpn: "MaxLinear XR21B1422IL40TR-F ⚠", x: 142.0, y: 130.0, size: [6.0, 6.0], height: 0.9, side: top}
+  - {ref: U_MP3,    desc: "MAX3160E multiprotocol transceiver COM3", mpn: "ADI MAX3160EEAP+ ⚠", x: 142.0, y: 140.0, size: [7.2, 7.8], height: 2.0, side: top}
+  - {ref: U_MP4,    desc: "MAX3160E multiprotocol transceiver COM4", mpn: "ADI MAX3160EEAP+ ⚠", x: 125.0, y: 130.0, size: [7.2, 7.8], height: 2.0, side: top}
+  - {ref: U_DRW,    desc: "DRV8803 drawer solenoid low-side driver", mpn: "TI DRV8803PWPR ⚠", x: 152.0, y: 140.0, size: [6.6, 5.0], height: 1.2, side: top}
+  # Audio, BMC, service, GPIO
+  - {ref: U_CODEC,  desc: "ALC897 HD Audio codec", mpn: "Realtek ALC897 ⚠", x: 80.0, y: 46.0, size: [9.0, 9.0], height: 1.6, side: top}
+  - {ref: U_BMC,    desc: "STM32G0B1CET6 BMC (LQFP-48)", mpn: "ST STM32G0B1CET6 ⚠", x: 100.0, y: 46.0, size: [9.0, 9.0], height: 1.6, side: top}
+  - {ref: U_GPIO,   desc: "PCA9535 I/O expander (BMC I2C, +3V3_SB)", mpn: "NXP PCA9535PW,118", x: 110.0, y: 46.0, size: [7.8, 4.4], height: 1.2, side: top}
+  - {ref: U_FT,     desc: "FT4232HQ service bridge (+3V3_SVC)", mpn: "FTDI FT4232HQ-REEL", x: 124.0, y: 46.0, size: [9.0, 9.0], height: 0.9, side: top}
+  - {ref: U_AMP,    desc: "TPA3138D2 2x 10 W class-D from +12V", mpn: "TI TPA3138D2PWPR", x: 152.0, y: 26.0, size: [11.0, 6.4], height: 1.2, side: top}
+  - {ref: J_SPK,    desc: "Speaker 4-pin (L+, L-, R+, R-)", x: 164.0, y: 22.0, size: [5.0, 10.2], height: 9.0, side: top}
+  - {ref: J_PUSB,   desc: "Powered-USB 12 V internal 2x4 header: USB 2.0 + 12 V 1.5 A + 5 V (cable option, DV-5)", x: 164.0, y: 100.0, size: [5.1, 10.2], height: 9.0, side: top}
+  - {ref: J_FAN,    desc: "4-pin PWM fan header, DNP in the Sequoia case; fitted only for third-party ITX chassis with a fan (ISS-052)", x: 150.0, y: 121.0, size: [10.2, 5.8], height: 11.0, side: top, variant: DNP}
+  # Module socket, M.2 sockets, SIMs (connector bodies; the card envelopes are keep-outs below)
+  - {ref: J_MU,     desc: "260-pin SO-DIMM socket STD 8.0 mm", mpn: "TE Connectivity 2309411-1", x: 89.8, y: 58.5, size: [78.0, 7.0], height: 8.0, side: top}
+  - {ref: J_M2M,    desc: "M.2 M-key socket (NVMe PCIe 3.0 x2, DV-1)", mpn: "M.2 M-key socket, seating height matched to ST_M2M ⚠ orderable PN at phase 2", x: 18.0, y: 26.0, size: [6.0, 23.0], height: 4.2, side: top}
+  - {ref: J_M2E,    desc: "M.2 E-key socket 2230 (PCIe x1 + USB2 BT), FULL", mpn: "M.2 E-key socket ⚠ orderable PN at phase 2", x: 112.0, y: 26.0, size: [6.0, 23.0], height: 4.2, side: top, variant: FULL}
+  - {ref: J_M2B,    desc: "M.2 B-key socket 3052 (USB 2.0 + dual SIM via the module's UIM1/UIM2), FULL", mpn: "M.2 B-key socket ⚠ orderable PN at phase 2", x: 146.0, y: 62.0, size: [23.0, 6.0], height: 4.2, side: top, variant: FULL}
+  - {ref: J_SIM1,   desc: "nano-SIM 1, push-push, outboard of the B-key card (ISS-042)", mpn: "Molex 104224-0820 ⚠", x: 139.0, y: 48.0, size: [12.5, 14.0], height: 1.5, side: top, variant: FULL}
+  - {ref: J_SIM2,   desc: "nano-SIM 2, push-push, outboard of the B-key card", mpn: "Molex 104224-0820 ⚠", x: 155.0, y: 48.0, size: [12.5, 14.0], height: 1.5, side: top, variant: FULL}
+m2_slots:   # card envelopes; standoff refs point to mounting_holes (ISS-020)
+  - {ref: J_M2M, key: M, size: "2280", x_connector: 18.0, y: 26.0, axis: "+X", card: [80.0, 22.0], standoff: ST_M2M, iface: "PCIe 3.0 x2 NVMe (HSIO10/11), DV-1", heat: "1.5 mm pad to the top-case pedestal"}
+  - {ref: J_M2E, key: E, size: "2230", x_connector: 112.0, y: 26.0, axis: "+X", card: [30.0, 22.0], standoff: ST_M2E, iface: "PCIe x1 (HSIO9) + USB2 (Wi-Fi 6E/7 + BT)", variant: FULL}
+  - {ref: J_M2B, key: B, size: "3052", x_connector: 146.0, y: 62.0, axis: "+Y", card: [30.0, 52.0], standoff: ST_M2B, iface: "USB 2.0 + UIM1/UIM2 (LTE / 5G over USB 2.0, DV-2)", variant: FULL}
+heat_sources:   # w_sust = sustained heat in the T11 case (ME §8 table); w_max = per-part peak. top_z = top face above PCB top.
+  - {ref: MU,     part: J_MU,   x: 89.8,  y: 92.0,  size_x: 40, size_y: 40, top_z: 8.05, w_typ: 8.0, w_sust_n100: 9.0, w_sust_n305: 18.0, w_max: 38.9, interface: "pedestal + 1.5 mm soft pad", note: "PL1 + 3.0 module overhead ⚠ (LPDDR5, eMMC, module VR); w_max = N305 PL2 35 W / 0.9"}
+  - {ref: NVME,   part: J_M2M,  x: 58.0,  y: 26.0,  size_x: 80, size_y: 22, top_z: 4.55, w_typ: 2.0, w_sust: 5.0, w_max: 8.25, interface: "pedestal + 1.5 mm pad", note: "top_z ⚠ = standoff 2.5 + card 0.8 + components 1.25, from STEP"}
+  - {ref: I226,   part: U_ETH1, x: 40.5,  y: 135.0, size_x: 34, size_y: 7,  top_z: 1.0, w_typ: 2.4, w_sust: 2.4, w_max: 2.7, interface: "one pedestal bar + 1.5 mm pad", note: "4x i226-V"}
+  - {ref: PS_12V, part: PS_12V, x: 34.0,  y: 102.5, size_x: 28, size_y: 25, top_z: 10.0, w_typ: 0.8, w_sust: 3.0, w_max: 6.0, interface: "air + PCB planes"}
+  - {ref: U_5VU,  part: U_5VU,  x: 34.0,  y: 80.0,  size_x: 20, size_y: 14, top_z: 6.0, w_typ: 0.3, w_sust: 1.5, w_max: 3.0, interface: "air + PCB planes"}
+  - {ref: J_M2B,  part: J_M2B,  x: 146.0, y: 88.0,  size_x: 30, size_y: 52, top_z: 4.55, w_typ: 0.5, w_sust: 4.0, w_max: 9.9, interface: "top boss + 1.5 mm pad (FULL)"}
+  - {ref: J_M2E,  part: J_M2E,  x: 127.0, y: 26.0,  size_x: 30, size_y: 22, top_z: 4.55, w_typ: 0.5, w_sust: 2.0, w_max: 3.3, interface: "air (FULL)"}
+  - {ref: U_AMP,  part: U_AMP,  x: 152.0, y: 26.0,  size_x: 11, size_y: 6.4, top_z: 1.2, w_typ: 0.1, w_sust: 0.9, w_max: 3.5, interface: "PCB thermal pad + air"}
+thermal_stacks:   # pedestal stack-ups (ISS-026). Datum = PCB top (board clamped between TopHeatsink boss and standoff).
+  MU:
+    pad: {material: "soft gap pad >= 3 W/mK, <= 40 Shore 00, rated to 60 % compression ⚠ (Bergquist / Laird class, PN at phase 2)", thickness: 1.5}
+    pedestal_face_z_from_pcb_top: 9.0  # = 8.05 + nominal gap 0.95
+    nominal_gap: 0.95
+    contributors_worst: {boss_to_pedestal_machining: 0.05, mu_standoff: 0.10, module_pcb: 0.10, pad_height_on_module: 0.05, pedestal_flatness: 0.05}
+    gap_worst: [0.60, 1.30]            # 0.95 -/+ 0.35 -> compression 60 % .. 13 %
+    gap_rss: [0.78, 1.12]              # 0.95 -/+ 0.166 -> compression 48 % .. 25 %
+  NVME:
+    pad: {material: "same family", thickness: 1.5}
+    nominal_gap: 1.0
+    contributors_worst: {boss_to_pedestal_machining: 0.05, m2_standoff: 0.10, card_thickness: 0.08, component_height: 0.10, pedestal_flatness: 0.05}
+    gap_worst: [0.62, 1.38]            # compression 59 % .. 8 % ⚠ top_z from the STEP of the shipped SSD
+  I226:
+    pad: {material: "same family", thickness: 1.5}
+    nominal_gap: 1.0
+    contributors_worst: {boss_to_pedestal_machining: 0.05, package_height: 0.10, pedestal_flatness: 0.05}
+    gap_worst: [0.80, 1.20]            # compression 47 % .. 20 %
+power:   # numbers shared by EE §6.2, ME §8, spec §3/§4 and the label
+  input: {v_min: 10.8, v_max: 28.0, ov_cutoff: 30.5, current_limit_a: 9.5, power_shed_w: 95.0, power_alert_w: 100.0, adapters: "LPS 12 V / 8.33 A or 24 V / 4.17 A (100 W)"}
+  internal_dissipation_sustained_w: {N100_STD: 25.5, N100_FULL: 32.1, N305_STD: 35.5, N305_FULL: 42.1}
+  enclosure_conductance_w_per_k: 1.3   # ⚠ estimate, T11 measures it
+  rating: "System (Sequoia fanless case): 0…+40 °C ambient with N100 (PL1 6 W / PL2 25 W), 0…+35 °C with N305 (PL1 15 W / PL2 35 W). Module: 0–60 °C (DFRobot rating)"
+label:
+  rating_text: "12–24 V ⎓ 100 W max (8.3 A at 12 V, 4.2 A at 24 V) — DC only, 24 V AC not supported"
+  temperature_text: "0…+40 °C (N100) / 0…+35 °C (N305)"
+  hot_surface: "IEC 60417-5041 symbol on the TopHeatsink (top exceeds 60 °C at the rated ambient)"
+keepouts:   # members: fully inside; anchored: centre inside; straddle: crosses the edge; max_height_under: limit for any other part whose centre is inside
+  - {name: "Module zone (only parts <= 1.5 mm under the module)", side: top, shape: rect, x1: 55.0, y1: 60.0, x2: 124.6, y2: 120.0, max_height_under: 1.5}
+  - {name: "SO-DIMM latch envelope left", side: top, shape: rect, x1: 48.8, y1: 55.0, x2: 55.0, y2: 68.0, max_height_under: 0.0, note: "no part except the socket body"}
+  - {name: "SO-DIMM latch envelope right", side: top, shape: rect, x1: 124.6, y1: 55.0, x2: 130.8, y2: 68.0, max_height_under: 0.0}
+  - {name: "M.2 M-key card 2280", side: top, shape: rect, x1: 18.0, y1: 15.0, x2: 98.0, y2: 37.0, anchored: [J_M2M], max_height_under: 1.0}
+  - {name: "M.2 E-key card 2230", side: top, shape: rect, x1: 112.0, y1: 15.0, x2: 142.0, y2: 37.0, anchored: [J_M2E], max_height_under: 1.0}
+  - {name: "M.2 B-key card 3052", side: top, shape: rect, x1: 131.0, y1: 62.0, x2: 161.0, y2: 114.0, anchored: [J_M2B], max_height_under: 1.0}
+  - {name: "DI field island (ISO1212 field side, functional isolation)", side: both, shape: rect, x1: 2.0, y1: 10.0, x2: 12.0, y2: 62.0, creepage: 1.5, clearance: 1.0, members: [J_DIO], straddle: [U_DI1, U_DI2]}
+  - {name: "Isolated CAN island (GND_ISO)", side: both, shape: rect, x1: 2.0, y1: 63.0, x2: 12.0, y2: 78.0, creepage: 2.0, clearance: 1.5, members: [J_CAN], straddle: [U_CAN]}
+  - {name: "I/O shield region (rear connectors only)", side: top, shape: rect, x1: 5.0, y1: 150.5, x2: 165.0, y2: 170.0, members: [J_DCIN, J_ETH12, J_ETH34, J_USB3A, J_USBC, J_DPHDMI, J_COM, J_CD]}

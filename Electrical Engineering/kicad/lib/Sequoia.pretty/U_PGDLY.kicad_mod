@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "27ff6f19-2265-423e-ab98-60882d9e05ae")
+		(uuid "36a663ca-f5ef-424d-aef8-57058758de1d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "U_PGDLY"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "856c2575-702c-4564-a715-1fb27b58ba6c")
+		(uuid "9c0adf4a-03a0-4e4f-8e9b-57368823c280")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d7761b15-37aa-4e64-abe0-40f9a8defcb0")
+		(uuid "f9ee9a2e-d325-427a-8961-5126abd6d6a1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dc91038c-f60e-42ad-afc1-84da55d0f462")
+		(uuid "0b9c0acf-9fc0-4254-9bdd-986e549ba894")
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "be57840e-1a19-440e-81c7-171488b2f096")
+		(uuid "9a530261-b4aa-46d2-bf73-3711b1d6358e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "U_MP3"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "b8fc307d-4a94-4549-b8e5-fb3eaf835c2e")
+		(uuid "b498cb1e-243b-4695-b6a3-304f2ddfe8b1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dfa3ad8d-a7df-478a-86d4-cac825427566")
+		(uuid "6fc0215e-5af5-4b1f-ac47-6c4a32325325")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7d804e25-9bfb-4a14-8c4b-1f8b55e21a1b")
+		(uuid "c773b1a8-af5f-444d-b2ee-36f5789aabc3")
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "10341a6b-1dd5-411f-91c2-f1607838627d")
+		(uuid "b2d88fc6-b8fd-4840-8773-d33a940aa370")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "U_MP4"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "8a6b7332-6f0a-4231-8bc1-be927c00c58c")
+		(uuid "1079e787-8758-474e-9f90-b8121d0f643f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bbb182a1-0d71-4253-b9f3-fc00293d3c29")
+		(uuid "591bfbce-3b82-444d-a8e6-250650d5c8da")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "13cb7643-32bf-442b-bad5-3266767f916c")
+		(uuid "ae9d1048-73d7-4b85-a2d9-8d52c6d4f717")
 		(effects
 			(font
 				(size 1.27 1.27)

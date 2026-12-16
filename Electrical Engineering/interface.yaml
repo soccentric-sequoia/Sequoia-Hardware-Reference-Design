@@ -139,12 +139,12 @@ internal_parts:   # size = [X, Y] body incl. pads; height above PCB top; all sid
   - {ref: J_DIO,    desc: "10-pos 3.5 mm pluggable terminal: DI1-4, DI_COM, DO1-4, DO_GND (ISS-031)", mpn: "Phoenix Contact MC 1,5/10-G-3,5 ⚠", x: 7.0, y: 30.0, size: [8.0, 35.0], height: 9.0, mated_height: 20.0, side: top}
   - {ref: U_DI1,    desc: "ISO1212 dual isolated 24 V DI (DI1/2), straddles the DI island edge x 12", mpn: "TI ISO1212DBQR", x: 12.0, y: 51.0, size: [5.0, 6.0], height: 1.75, side: top}
   - {ref: U_DI2,    desc: "ISO1212 dual isolated 24 V DI (DI3/4)", mpn: "TI ISO1212DBQR", x: 12.0, y: 58.0, size: [5.0, 6.0], height: 1.75, side: top}
-  - {ref: U_DO,     desc: "TPL7407L 7-ch low-side driver, 4 used: DO1-4 sinking 30 V / 0.5 A, COM clamp to the external supply", mpn: "TI TPL7407LPWR", x: 19.0, y: 60.0, size: [6.0, 10.0], height: 1.2, side: top}
+  - {ref: U_DO,     desc: "TPL7407L 7-ch low-side driver, 4 used: DO1-4 sinking 30 V / 0.5 A, COM clamp to the external supply", mpn: "TI TPL7407LPWR", x: 19.5, y: 60.0, size: [6.0, 10.0], height: 1.2, side: top}
   - {ref: J_CAN,    desc: "Isolated CAN-FD 1x4 (CAN_H, CAN_L, GND_ISO, SHLD)", x: 6.0, y: 70.0, size: [3.0, 10.2], height: 9.0, side: top}
   - {ref: U_CAN,    desc: "ISOW1044 isolated CAN-FD + isolated power, straddles the CAN island edge x 12", mpn: "TI ISOW1044DFMR ⚠", x: 12.0, y: 70.0, size: [7.5, 10.3], height: 2.65, side: top}
   - {ref: J_COM3,   desc: "COM3 2x5 2.54 (DE-9 IDC order), RS-232/422/485 via MAX3160E", x: 8.0, y: 86.0,  size: [5.1, 12.7], height: 9.0, side: top}
   - {ref: J_COM4,   desc: "COM4 2x5 2.54 (DE-9 IDC order), RS-232/422/485 via MAX3160E", x: 8.0, y: 100.0, size: [5.1, 12.7], height: 9.0, side: top}
-  - {ref: J_TOUCH,  desc: "USB 2.0 touch header 1x5 (USB2514B #1 port 3)", x: 8.0, y: 113.0, size: [2.6, 12.7], height: 9.0, side: top}
+  - {ref: J_TOUCH,  desc: "USB 2.0 touch header 1x5 (USB2514B #1 port 3)", x: 8.0, y: 113.3, size: [2.6, 12.7], height: 9.0, side: top}
   - {ref: J_EDP,    desc: "eDP 1.4 40-pin I-PEX 20455-040E + backlight 12 V/EN/PWM, body along X (ISS-021)", mpn: "I-PEX 20455-040E-12 ⚠", x: 40.0, y: 124.5, size: [38.0, 6.0], height: 3.0, side: top, note: "38 x 6 is a reserved envelope ⚠ replaced by the I-PEX drawing size"}
   # Power
   - {ref: U_SB,     desc: "LMR36506 +3V3_SB always-on buck (VIN -> 3.3 V 0.6 A)", mpn: "TI LMR36506RFRPER ⚠", x: 14.0, y: 124.0, size: [5.0, 5.0], height: 2.0, side: top}
@@ -164,7 +164,7 @@ internal_parts:   # size = [X, Y] body incl. pads; height above PCB top; all sid
   - {ref: U_CLKBUF, desc: "PCIe REFCLK fan-out buffer 1:4 for the four i226 (ISS-002)", mpn: "Renesas 9DBL411BGLFT", x: 66.0, y: 126.0, size: [5.0, 5.0], height: 1.0, side: top}
   - {ref: U_HUBA,   desc: "USB2514BI #1: front header x2, touch, powered USB", mpn: "Microchip USB2514BI-AEZG", x: 78.0, y: 126.0, size: [6.0, 6.0], height: 0.9, side: top}
   - {ref: U_HUBB,   desc: "USB2514BI #2: FT231X COM2, XR21B1422 COM3/4, STM32 BMC, USB-C data", mpn: "Microchip USB2514BI-AEZG", x: 88.0, y: 126.0, size: [6.0, 6.0], height: 0.9, side: top}
-  - {ref: BT1,      desc: "CR2032 SMT holder, horizontal (Mu RTC)", mpn: "Keystone 3034 ⚠", x: 102.0, y: 133.0, size: [21.0, 21.0], height: 4.2, side: top}
+  - {ref: BT1,      desc: "CR2032 SMT holder, horizontal (Mu RTC)", mpn: "Keystone 3034 ⚠", x: 102.0, y: 132.5, size: [21.0, 21.0], height: 4.2, side: top}
   - {ref: U_USBC,   desc: "TPS25821 USB-C 5 V/3 A source controller", mpn: "TI TPS25821DSSR ⚠", x: 82.0, y: 146.0, size: [3.0, 3.0], height: 0.8, side: top}
   - {ref: U_HDMI,   desc: "TPD12S521 HDMI ESD + level shift + 5 V limit", mpn: "TI TPD12S521DBTR", x: 100.0, y: 147.0, size: [9.7, 6.4], height: 1.2, side: top}
   # Serial / POS

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at 0 0 0)
 		(layer "F.SilkS")
-		(uuid "d5b4b61b-fde0-4dd9-87e0-c26e08ae5dc6")
+		(uuid "11c25df5-5999-4c2f-bf06-2411dcde00f4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "Q_MUSYSRST"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "f647d08f-bd15-40d4-9d0f-685c7a266593")
+		(uuid "eccb3648-3764-4ab1-ac92-a1ff8f5eb542")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5c21f83c-81f8-4155-aa14-99fd25056e99")
+		(uuid "5309ad83-2e66-4071-af98-7f5e2d610234")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,7 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "95a580ca-d97e-4bce-ae60-06b3b1f1d958")
+		(uuid "39eb54f4-8fb2-4458-bb40-5748fd5e8254")
 		(effects
 			(font
 				(size 1.27 1.27)

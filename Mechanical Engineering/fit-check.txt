@@ -1,12 +1,12 @@
 # Sequoia rev-A enclosure fit-check
-PCB STEP: /work/build/3d/Sequoia.step
-PCB STEP SHA-256: bd8ec170c664fc57f818ef2bf11ce238745dd5075bc4ead70eb12b12c4600a40
-Assembly STEP SHA-256: 2f3f1fd094f18f2f95b018dd54575a2c54d04ac3659dee8773ce16326537f317
+PCB STEP: /repo/platforms/sequoia/build/.work/3d/Sequoia.step
+PCB STEP SHA-256: eeed66929ab8ae070befcc5474ac79226ecd0d66bb19d1fb315bf99138b2fa91
+Assembly STEP SHA-256: 08ba9628582e3b4011f81020fdde5e5532708a12b69374518355e3f5afad1f1d
 [PASS] 01 Envelope X matches YAML: out_x=186.00 mm envelope=186.00
 [PASS] 02 Envelope Y matches YAML: out_y=175.00 mm envelope=175.00
 [PASS] 03 Envelope Z matches YAML: out_h=72.15 mm envelope=72.15
 [PASS] 04 All manufactured parts present: 9 parts, missing=[]
-[PASS] 05 Real PCB STEP imported: step=Sequoia.step sha256=bd8ec170c664fc57 bbox=(0.0..170.0, -0.5..172.5)
+[PASS] 05 Real PCB STEP imported: step=Sequoia.step sha256=eeed66929ab8ae07 bbox=(0.0..170.0, -0.5..172.5)
 [PASS] 06 IOShield openings match rear_io and webs >= 1.2: 8 openings, min web=1.90 mm, 0 NOT VERIFIED
 [PASS] 07 FrontPanel openings and 6 antenna holes: 8 front items, 6 antenna holes
 [PASS] 08 ITX mounting holes and standoffs align: 4 #6-32 holes at YAML coordinates

@@ -6,8 +6,7 @@ Revision: A
 ## Board
 
 - Size: 170.0 x 170.0 mm, 8 layers, 1.6 mm
-- Corner radius: n/a mm
-- Max component height: n/a mm top, 2.5 mm bottom
+- Max component height: 2.5 mm bottom
 - Mounting holes: 9
 - Edge connectors: 0
 - LEDs: 0
